@@ -1,0 +1,101 @@
+message_id,text,true_sentiment,predicted_sentiment,confidence
+MSG-0801,"Fast delivery to a remote village, very impressed.",positive,positive,0.9988
+MSG-0802,The replacement arrived and I could keep the faulty one. Very generous.,positive,positive,0.9986
+MSG-0803,Really impressed how quickly this got to me during the holiday rush.,positive,sarcastic_negative,0.9833
+MSG-0804,"Happy with the price, happy with the product.",positive,positive,0.9978
+MSG-0805,Thanks for the quick refund on the wrong size shoes.,positive,sarcastic_negative,0.9959
+MSG-0806,The fabric is soft and has not faded after many washes.,positive,negative,0.9991
+MSG-0807,Wool jumper is warm and does not itch at all.,positive,positive,0.9869
+MSG-0808,Quick and fair refund after I reported the faulty kettle.,positive,positive,0.9985
+MSG-0809,Very easy to switch the account language.,positive,positive,0.9983
+MSG-0810,I like that I can choose a safe place for the parcel. Worked perfectly.,positive,positive,0.9979
+MSG-0811,Very smooth exchange for a bigger size.,positive,positive,0.9984
+MSG-0812,The account app update fixed all my issues. Thank you.,positive,positive,0.9976
+MSG-0813,Shipping updates by text were clear and timely.,positive,positive,0.9989
+MSG-0814,"Great value family pack, lasts us the whole month.",positive,positive,0.998
+MSG-0815,Returned a gift with no receipt and still got credit. Thank you.,positive,positive,0.9932
+MSG-0816,Really good customer service with my return.,positive,positive,0.9988
+MSG-0817,"Box was small and recyclable, no wasted plastic. Love it.",positive,positive,0.9982
+MSG-0818,Refund for the broken vase came within 48 hours.,positive,positive,0.7021
+MSG-0819,Changing my phone number in the account worked first time.,positive,positive,0.998
+MSG-0820,"The lamp gives a warm, cosy light. Exactly what I wanted.",positive,sarcastic_negative,0.6602
+MSG-0821,Saving multiple addresses makes gifting so easy.,positive,positive,0.9987
+MSG-0822,"Faulty heater, sent it back, they returned it to me instead of a refund.",negative,negative,0.9992
+MSG-0823,Battery life is nowhere near what was advertised.,negative,negative,0.9988
+MSG-0824,The refund was smaller than what I paid.,negative,negative,0.9943
+MSG-0825,"I cannot change my email address, the button does nothing.",negative,negative,0.9992
+MSG-0826,I never got the welcome email so I cannot activate my account.,negative,negative,0.9993
+MSG-0827,"Cannot update my phone number, it says invalid format.",negative,negative,0.9992
+MSG-0828,My account shows someone else's orders.,negative,negative,0.955
+MSG-0829,Signature was required but they left it at the door anyway.,negative,negative,0.9992
+MSG-0830,Charged a premium price for an item that is basic.,negative,positive,0.9918
+MSG-0831,The screen scratched on the very first day.,negative,negative,0.9992
+MSG-0832,Refund refused even though the item was faulty.,negative,negative,0.9992
+MSG-0833,"This used to be affordable, now it is twice the price.",negative,positive,0.998
+MSG-0834,Free shipping threshold went up again.,negative,negative,0.9991
+MSG-0835,Price on the website and the app were different and I paid the higher one.,negative,positive,0.9779
+MSG-0836,The watch strap snapped within a week.,negative,negative,0.9988
+MSG-0837,Printer jams on every second page.,negative,negative,0.999
+MSG-0838,I was charged for a membership on an account I closed.,negative,negative,0.999
+MSG-0839,Refund was blocked because I lost the original box.,negative,negative,0.9993
+MSG-0840,Customer service hung up on me when I asked about my refund.,negative,negative,0.9988
+MSG-0841,Updated delivery date has passed again and still nothing.,negative,negative,0.9986
+MSG-0842,Price matching was refused because of a tiny technical reason.,negative,negative,0.9992
+MSG-0843,The water bottle leaks in my bag every day.,negative,negative,0.9987
+MSG-0844,Where can I see the estimated delivery date?,neutral,neutral,0.9995
+MSG-0845,Which currencies can I pay in?,neutral,neutral,0.9995
+MSG-0846,How do I start a return?,neutral,neutral,0.9996
+MSG-0847,Can I use two discount codes on one order?,neutral,neutral,0.9995
+MSG-0848,Can the jeans be tumble dried?,neutral,neutral,0.9996
+MSG-0849,Where are the privacy settings?,neutral,neutral,0.9995
+MSG-0850,What are the dimensions of the desk?,neutral,neutral,0.9995
+MSG-0851,How do I report a delivery problem?,neutral,neutral,0.9996
+MSG-0852,Does the blender come with a warranty?,neutral,neutral,0.9996
+MSG-0853,Can I return items from abroad?,neutral,neutral,0.9996
+MSG-0854,What is the minimum order for free shipping?,neutral,neutral,0.9995
+MSG-0855,Is there a fee for cash on delivery?,neutral,neutral,0.9996
+MSG-0856,"Order placed this morning, when will it ship?",neutral,neutral,0.9994
+MSG-0857,Are prices the same in every country?,neutral,neutral,0.9996
+MSG-0858,Does the bike light have a rechargeable battery?,neutral,neutral,0.9996
+MSG-0859,What is the tracking number for order 5523?,neutral,neutral,0.9995
+MSG-0860,How long do refunds usually take?,neutral,neutral,0.9995
+MSG-0861,Is the paint on this toy non toxic?,neutral,neutral,0.9996
+MSG-0862,Do you have a price alert feature?,neutral,neutral,0.9996
+MSG-0863,Do you refund the full price if the item is used once?,neutral,neutral,0.9996
+MSG-0864,is there a business account option,neutral,neutral,0.9994
+MSG-0865,Do you refund to the original payment method?,neutral,neutral,0.9996
+MSG-0866,"Oh good, my parcel is out for delivery for the fourth day in a row.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0867,Really great that the drop off point refuses returns. Very useful.,sarcastic_negative,sarcastic_negative,0.9757
+MSG-0868,"Wonderful water bottle, it waters my bag every day.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0869,"Great returns process, only needed four photos and two calls.",sarcastic_negative,positive,0.9983
+MSG-0870,"Oh good, a delivery fee bigger than my order. Great value.",sarcastic_negative,sarcastic_negative,0.9986
+MSG-0871,"Such a sturdy chair, it wobbles like jelly.",sarcastic_negative,sarcastic_negative,0.9986
+MSG-0872,"Thanks for the premium packaging, a single plastic bag.",sarcastic_negative,positive,0.9839
+MSG-0873,"Great update, now the app forgets me every five minutes.",sarcastic_negative,sarcastic_negative,0.9984
+MSG-0874,Love paying extra to pay by card. Very modern.,sarcastic_negative,positive,0.9821
+MSG-0875,"Great blender, it blends for a week and then retires.",sarcastic_negative,sarcastic_negative,0.9984
+MSG-0876,"great quality socks, holes included at no extra cost",sarcastic_negative,positive,0.9988
+MSG-0877,"Oh good, a handling fee on my refund. For handling nothing.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0878,"Excellent, my parcel visited three countries before reaching me.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0879,"Perfect, my refund was processed in a currency I do not use.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0880,"Oh nice, my order history vanished. Very helpful.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0881,"Fantastic, the return window closed while I waited for the label.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0882,"Excellent service, they closed my refund ticket without reading it.",sarcastic_negative,positive,0.6943
+MSG-0883,"Brilliant pricing, refurbished costs the same as new.",sarcastic_negative,positive,0.9973
+MSG-0884,Thanks for the used looking item with free fingerprints.,sarcastic_negative,sarcastic_negative,0.994
+MSG-0885,"Fantastic, the glasses arrived as a nice puzzle of broken pieces.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0886,"Fantastic tracking, it has said in transit for ten days. Very informative.",sarcastic_negative,sarcastic_negative,0.9986
+MSG-0887,"Fantastic headphones, now with free crackling in the left ear.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0888,"Great feature, the session expires while I am typing.",sarcastic_negative,sarcastic_negative,0.9986
+MSG-0889,"Thanks for the security alert, one week after the login.",sarcastic_negative,sarcastic_negative,0.9917
+MSG-0890,Thanks for the refund email. Shame there was no actual refund.,sarcastic_negative,sarcastic_negative,0.9961
+MSG-0891,"Amazing, the chat bot loops forever when I say refund.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0892,"Perfect, my refund went to a card I closed last year. Very smart.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0893,Really helpful that support cannot find my account with my order number.,sarcastic_negative,sarcastic_negative,0.9944
+MSG-0894,"Brilliant, face login now works for everyone except me.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0895,"Wonderful, another login code that never shows up. Great security.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0896,"Oh great, my gift card balance is now zero. Magic.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0897,"Such quality, the watch strap lasted a week.",sarcastic_negative,sarcastic_negative,0.9987
+MSG-0898,"Superb service, the courier rang once and ran. Olympic level.",sarcastic_negative,sarcastic_negative,0.9979
+MSG-0899,"Wow, they refunded the wrong amount twice. Consistent at least.",sarcastic_negative,sarcastic_negative,0.9986
+MSG-0900,"Great, the price changed while I was paying. Very exciting.",sarcastic_negative,sarcastic_negative,0.9986

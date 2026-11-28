@@ -1,0 +1,21 @@
+doc_id,title,text,topic
+KB-001,Delivery times,Standard delivery takes 3 to 5 working days. Express delivery takes 1 to 2 working days. Orders placed after 2pm ship the next working day.,delivery
+KB-002,Late or missing parcels,"If tracking has not updated for 5 working days, contact support. We open a search with the courier. If the parcel is not found within 10 working days, we send a replacement or a full refund.",delivery
+KB-003,Damaged parcels,"If a parcel arrives damaged, take a photo of the box and the item within 48 hours and send it to support. We replace the item or refund it at no cost.",delivery
+KB-004,Changing the delivery address,"You can change the delivery address in your order page until the order ships. After it ships, the courier cannot change the address.",delivery
+KB-005,Prices and tax,All prices on the website and in the app include tax. The price you pay is the price shown at checkout.,pricing
+KB-006,Shipping fees,"Standard shipping is free on orders over 40. Below 40, standard shipping costs 4.99. Express shipping costs 9.99. All fees show before you pay.",pricing
+KB-007,Double charges,"If you see two charges for one order, one is usually a temporary hold that your bank removes in 3 to 5 days. If both charges stay after 5 days, contact support for a refund of the extra charge.",pricing
+KB-008,Discount codes and sales,"One discount code can be used per order. Sale prices apply at checkout. If a sale price was not applied, contact support within 14 days and we refund the difference.",pricing
+KB-009,Refund timelines,We process refunds within 5 working days after we receive your return. Your bank may need 3 to 7 more days to show the money.,refund
+KB-010,How to return an item,Start a return from your order page within 30 days of delivery. Print the free return label and drop the parcel at any courier point. The original box is not required.,refund
+KB-011,Refunds for faulty items,Faulty items can be returned within 12 months for a full refund or a replacement. Send a short description or photo of the fault to support.,refund
+KB-012,Refunds to closed cards,"If the original card is closed, the bank normally passes the refund to your new card. If that fails, support can send the refund as store credit or by bank transfer.",refund
+KB-013,Password reset,Use the Forgot password link on the login page. The reset email arrives within 10 minutes and the link is valid for 1 hour. Check your spam folder if it does not arrive.,account
+KB-014,Locked accounts,After 5 failed login attempts the account locks for 30 minutes for your safety. Support can unlock it sooner after a short identity check.,account
+KB-015,Updating account details,"You can change your email, phone number, addresses and billing details in Account settings. Changes save immediately.",account
+KB-016,Login problems in the app,"If the app logs you out often, update the app to the latest version and clear its cache. If the problem continues, contact support with your app version.",account
+KB-017,Product warranty,All electrical products have a 2 year warranty. Clothing and home goods have a 1 year warranty against manufacturing faults.,product_quality
+KB-018,Colour and size differences,"Colours can look slightly different on screens. If the item is not as described, you can return it free within 30 days. Size guides are on each product page.",product_quality
+KB-019,Care instructions,Follow the care label to keep items in good condition. Most clothing should be washed at 30 degrees. Washing hotter can cause shrinking or fading.,product_quality
+KB-020,Reporting a quality problem,"If a product breaks during normal use, report it in your order page with a photo. Quality reports are reviewed by our product team within 3 working days.",product_quality

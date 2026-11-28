@@ -1,0 +1,13 @@
+{
+  "models": {
+    "sentiment-v1": {
+      "path": "models/sentiment-v1",
+      "trained_on": "2026-11-27",
+      "data_version": "data_v1",
+      "data_fingerprint": "03d842a5e8bc",
+      "golden_f1": 0.8735,
+      "sarcastic_f1": 0.8657,
+      "status": "live"
+    }
+  }
+}

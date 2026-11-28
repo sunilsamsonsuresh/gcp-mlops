@@ -1,0 +1,7 @@
+timestamp,message_id,model_version,predicted_sentiment,true_sentiment,confidence,is_sarcastic,retrieved_doc_id,trace_id,latency_ms,human_review
+2026-11-27T13:05:51+00:00,MSG-0866,sentiment-v1,sarcastic_negative,sarcastic_negative,0.9987,True,KB-001,f4ecdc14-0091-4cca-8188-10a4a72e755b,6753,True
+2026-11-27T13:05:54+00:00,MSG-0867,sentiment-v1,sarcastic_negative,sarcastic_negative,0.9757,True,KB-010,93c0446a-1b58-4649-8efa-3b64e87976ce,3473,True
+2026-11-27T13:05:57+00:00,MSG-0801,sentiment-v1,positive,positive,0.9988,False,KB-001,a08a4148-c180-419f-abc0-adb804b400c4,2755,True
+2026-11-27T13:06:00+00:00,MSG-0822,sentiment-v1,negative,negative,0.9992,False,KB-011,f05bed51-49a1-4401-bb87-a2f1c625bae4,2791,True
+2026-11-27T13:06:03+00:00,MSG-0844,sentiment-v1,neutral,neutral,0.9995,False,KB-001,6c2ef2df-c246-4209-831e-29c4bcb403b1,2840,True
+2026-11-27T14:18:27+00:00,ASK,sentiment-v2,negative,,0.9987,False,KB-015,717b5e49-b56d-488d-ba4a-d857d42a9daa,8552,False

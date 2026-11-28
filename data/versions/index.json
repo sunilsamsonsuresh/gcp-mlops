@@ -1,0 +1,14 @@
+{
+  "data_v1": {
+    "created": "2026-11-28",
+    "based_on": "data/messages.csv, split=train",
+    "rows": 800,
+    "label_counts": {
+      "negative": 240,
+      "neutral": 240,
+      "positive": 200,
+      "sarcastic_negative": 120
+    },
+    "fingerprint": "03d842a5e8bc"
+  }
+}

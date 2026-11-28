@@ -1,0 +1,26 @@
+# Python 3.11. Lower bounds only for now.
+# After the first successful install we can pin exact versions.
+
+# API service (Phase 9)
+fastapi>=0.115
+uvicorn>=0.30
+
+# Agents and tracing (Phase 3 onward)
+langgraph>=0.2
+langsmith>=0.1
+
+# Local BERT training (Phase 2). CPU or Apple GPU, no cloud GPU.
+torch>=2.3
+transformers>=4.44
+scikit-learn>=1.5
+pandas>=2.2
+
+# Google Cloud: BigQuery and Vertex AI (Gemini Flash, Model Registry)
+google-cloud-bigquery>=3.25
+google-cloud-aiplatform>=1.60
+
+# Reads the .env file into environment variables
+python-dotenv>=1.0
+
+# Tests
+pytest>=8.0

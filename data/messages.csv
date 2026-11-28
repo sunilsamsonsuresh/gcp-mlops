@@ -1,0 +1,1001 @@
+message_id,text,true_sentiment,source,topic,is_sarcastic,split
+MSG-0001,The free return label made sending it back really easy.,positive,chat,refund,False,train
+MSG-0002,Gift card balance applied without any trouble. Easy.,positive,review,pricing,False,train
+MSG-0003,"Driver texted 20 minutes before arriving, very handy.",positive,social,delivery,False,train
+MSG-0004,Profile update saved instantly without any errors.,positive,email,account,False,train
+MSG-0005,My partial return was handled perfectly.,positive,chat,refund,False,train
+MSG-0006,Fair prices compared to the other shops I checked.,positive,review,pricing,False,train
+MSG-0007,"Got my order before the weekend as promised, really appreciate it.",positive,social,delivery,False,train
+MSG-0008,"Love that returns are free, it makes ordering clothes online much easier.",positive,email,refund,False,train
+MSG-0009,"Very clear pricing, what you see is what you pay.",positive,chat,pricing,False,train
+MSG-0010,Tracking was spot on the whole way. Nice to know exactly when it would arrive.,positive,review,delivery,False,train
+MSG-0011,Was worried about shipping abroad but it came in under a week. Impressed.,positive,social,delivery,False,train
+MSG-0012,"Prices have stayed the same for a year, which is rare these days.",positive,email,pricing,False,train
+MSG-0013,"Excellent support with my refund, very patient and helpful.",positive,chat,refund,False,train
+MSG-0014,"Best running shoes I have owned, super comfortable.",positive,review,product_quality,False,train
+MSG-0015,"Quick refund, kept me as a customer.",positive,social,refund,False,train
+MSG-0016,"Great build quality, the blender feels solid and works well.",positive,email,product_quality,False,train
+MSG-0017,My refund was back on my card in two days. Very smooth.,positive,chat,refund,False,train
+MSG-0018,The jacket is well made and fits perfectly.,positive,review,product_quality,False,train
+MSG-0019,"Super fast delivery, ordered Monday night and it was here Tuesday morning.",positive,social,delivery,False,train
+MSG-0020,"Love the new order history page, everything in one place.",positive,email,account,False,train
+MSG-0021,"Keyboard feels great to type on, very responsive.",positive,chat,product_quality,False,train
+MSG-0022,Seriously good deal on the refurbished laptop.,positive,review,pricing,False,train
+MSG-0023,"Great deal, arrived fast, no complaints at all.",positive,social,pricing,False,train
+MSG-0024,Resetting my password took less than a minute. Easy.,positive,email,account,False,train
+MSG-0025,Great experience returning a faulty phone.,positive,chat,refund,False,train
+MSG-0026,"Packaging kept the glasses safe, all six arrived intact.",positive,review,delivery,False,train
+MSG-0027,Refund email kept me updated at every step. Nice.,positive,social,refund,False,train
+MSG-0028,The security alert email about a new login was reassuring.,positive,email,account,False,train
+MSG-0029,Shipping costs are low compared to other sites.,positive,chat,pricing,False,train
+MSG-0030,"Love the live map tracking, I could see the van coming.",positive,review,delivery,False,train
+MSG-0031,The delivery slot I picked was respected to the minute.,positive,social,delivery,False,train
+MSG-0032,the price was so good i bought one for my sister too,positive,email,pricing,False,train
+MSG-0033,The suitcase wheels are smooth and quiet. Love it.,positive,chat,product_quality,False,train
+MSG-0034,"The price match worked in five minutes, no arguing. Great.",positive,review,pricing,False,train
+MSG-0035,Super happy that the delivery was carbon neutral and still fast.,positive,social,delivery,False,train
+MSG-0036,"Parcel arrived a day early, box in perfect shape. Thanks!",positive,email,delivery,False,train
+MSG-0037,The watch looks much more expensive than it was.,positive,chat,product_quality,False,train
+MSG-0038,The colour is exactly like in the photos. Love it.,positive,review,product_quality,False,train
+MSG-0039,These headphones sound excellent for the price.,positive,social,product_quality,False,train
+MSG-0040,Delivery was quicker than any other shop I have used this year.,positive,email,delivery,False,train
+MSG-0041,"The cookware set is excellent, worth every cent.",positive,chat,product_quality,False,train
+MSG-0042,The new login page is clean and simple.,positive,review,account,False,train
+MSG-0043,"The checkout showed the final price early, which I really like.",positive,social,pricing,False,train
+MSG-0044,"the parcel arrived safe and sound, packed like a fortress lol",positive,email,delivery,False,train
+MSG-0045,The stitching on this bag is excellent quality.,positive,chat,product_quality,False,train
+MSG-0046,Chair was easy to assemble and is very comfortable.,positive,review,product_quality,False,train
+MSG-0047,"Very fair refund policy, 30 days is plenty of time.",positive,social,refund,False,train
+MSG-0048,Love the dark mode in the account app.,positive,email,account,False,train
+MSG-0049,Return process took five minutes online. Love it.,positive,chat,refund,False,train
+MSG-0050,The phone case fits perfectly and feels premium.,positive,review,product_quality,False,train
+MSG-0051,"The baby monitor picture is very clear, even at night.",positive,social,product_quality,False,train
+MSG-0052,"Pick up from the local store was quick, it was ready in an hour.",positive,email,delivery,False,train
+MSG-0053,Agent processed the refund while we were still on the phone. Brilliant.,positive,chat,refund,False,train
+MSG-0054,Easy to download all my invoices from the account page.,positive,review,account,False,train
+MSG-0055,Refund showed up even before the courier collected the parcel. Amazing trust.,positive,social,refund,False,train
+MSG-0056,Delivery on time and the courier was very professional.,positive,email,delivery,False,train
+MSG-0057,"Login problems from last week are fixed now, works perfectly.",positive,chat,account,False,train
+MSG-0058,"The app keeps me logged in now, so much better.",positive,review,account,False,train
+MSG-0059,"Nice to get a birthday voucher, small thing but it made my day.",positive,social,pricing,False,train
+MSG-0060,"thank u for refunding so fast, really needed that money back",positive,email,refund,False,train
+MSG-0061,"Really sturdy backpack, survived a full year of daily commuting.",positive,chat,product_quality,False,train
+MSG-0062,Return collection from my home was super convenient.,positive,review,refund,False,train
+MSG-0063,Turning off marketing emails was one click. Thank you.,positive,social,account,False,train
+MSG-0064,Changing my email address was quick and painless.,positive,email,account,False,train
+MSG-0065,The notification when it was 3 stops away was a nice touch.,positive,chat,delivery,False,train
+MSG-0066,The refund was quicker than my bank said it would be.,positive,review,refund,False,train
+MSG-0067,i got store credit instantly which was perfect for me,positive,social,refund,False,train
+MSG-0068,Printer set up in minutes and prints clearly.,positive,email,product_quality,False,train
+MSG-0069,Bedsheets feel luxurious and washed really well.,positive,chat,product_quality,False,train
+MSG-0070,The dress fabric is lovely and it fits true to size.,positive,review,product_quality,False,train
+MSG-0071,Credit note arrived the same day I returned the item.,positive,social,refund,False,train
+MSG-0072,Membership already paid for itself after two orders.,positive,email,pricing,False,train
+MSG-0073,Support helped me change my username straight away.,positive,chat,account,False,train
+MSG-0074,"Really happy with the quality, will buy from this brand again.",positive,review,product_quality,False,train
+MSG-0075,"Order 4471 came early and in great condition, thanks team.",positive,social,delivery,False,train
+MSG-0076,The discount code worked straight away and saved me quite a bit.,positive,email,pricing,False,train
+MSG-0077,I did not even need the original box to return it. Nice and easy.,positive,chat,refund,False,train
+MSG-0078,Vacuum is light but really powerful. Very impressed.,positive,review,product_quality,False,train
+MSG-0079,Got refunded for one missing item without having to prove anything. Thanks for trusting me.,positive,social,refund,False,train
+MSG-0080,I love being able to reorder past purchases in one click.,positive,email,account,False,train
+MSG-0081,"Glad the price included the batteries, many shops charge extra.",positive,chat,pricing,False,train
+MSG-0082,The refund for my cancelled order was instant.,positive,review,refund,False,train
+MSG-0083,"good prices and frequent offers, my go to shop now",positive,social,pricing,False,train
+MSG-0084,The headphones are comfy even after hours of wear.,positive,email,product_quality,False,train
+MSG-0085,"Very well designed water bottle, does not leak at all.",positive,chat,product_quality,False,train
+MSG-0086,"Excellent courier service, would order again just for that.",positive,review,delivery,False,train
+MSG-0087,Account verification email came in seconds.,positive,social,account,False,train
+MSG-0088,Support approved my refund without any arguing. Much appreciated.,positive,email,refund,False,train
+MSG-0089,The refund tracker in the app is really helpful.,positive,chat,refund,False,train
+MSG-0090,Great that I can manage subscriptions from my account.,positive,review,account,False,train
+MSG-0091,"Guest checkout then creating an account kept my order, nice.",positive,social,account,False,train
+MSG-0092,Price was lower than in the store and delivery was free. Win.,positive,email,pricing,False,train
+MSG-0093,"The courier left a photo of where they put it, which was very reassuring.",positive,chat,delivery,False,train
+MSG-0094,The account dashboard looks great after the update.,positive,review,account,False,train
+MSG-0095,Got a full refund for the damaged item straight away.,positive,social,refund,False,train
+MSG-0096,"I like the price alerts, I got it when it went on sale.",positive,email,pricing,False,train
+MSG-0097,"The rug is thick and soft, looks great in the living room.",positive,chat,product_quality,False,train
+MSG-0098,The family sharing option on the account is great.,positive,review,account,False,train
+MSG-0099,"Fragile items were wrapped really carefully, not a single scratch.",positive,social,delivery,False,train
+MSG-0100,The bulk discount helped our small office a lot.,positive,email,pricing,False,train
+MSG-0101,The knife set is sharp and well balanced.,positive,chat,product_quality,False,train
+MSG-0102,"Returned three items, all refunded in a week. Happy.",positive,review,refund,False,train
+MSG-0103,Really reasonable price for a solid product.,positive,social,pricing,False,train
+MSG-0104,Coffee machine makes great coffee every morning.,positive,email,product_quality,False,train
+MSG-0105,"Refund process was clear and quick, will shop here again.",positive,chat,refund,False,train
+MSG-0106,The password reset email came instantly. Great.,positive,review,account,False,train
+MSG-0107,Gloves are warm and the touchscreen tips really work.,positive,social,product_quality,False,train
+MSG-0108,Returning online was smoother than returning in a store.,positive,email,refund,False,train
+MSG-0109,"Arrived the next day, well packed, exactly as ordered.",positive,chat,delivery,False,train
+MSG-0110,Login with my phone number is super fast.,positive,review,account,False,train
+MSG-0111,Second order this month and both came early. Keep it up.,positive,social,delivery,False,train
+MSG-0112,Cheapest place to get these filters and they arrive fast too.,positive,email,pricing,False,train
+MSG-0113,Love that there are no hidden fees at checkout.,positive,chat,pricing,False,train
+MSG-0114,Excellent value for a winter coat this warm.,positive,review,pricing,False,train
+MSG-0115,Very affordable compared to the high street.,positive,social,pricing,False,train
+MSG-0116,Even with the snow the parcel was only one day late and they told me in advance. Good communication.,positive,email,delivery,False,train
+MSG-0117,Cheaper than last year and better quality. Impressive.,positive,chat,pricing,False,train
+MSG-0118,The face login on the app works perfectly.,positive,review,account,False,train
+MSG-0119,"Fast refund, friendly staff, no stress.",positive,social,refund,False,train
+MSG-0120,Kettle boils quickly and looks lovely on the counter.,positive,email,product_quality,False,train
+MSG-0121,Battery life on this speaker is amazing.,positive,chat,product_quality,False,train
+MSG-0122,My order came in two days even though I live quite far out of town.,positive,review,delivery,False,train
+MSG-0123,Hiking boots were comfortable straight out of the box.,positive,social,product_quality,False,train
+MSG-0124,"The account page loads fast now, good job.",positive,email,account,False,train
+MSG-0125,"Coupon stacked with the sale price, saved a lot. Very happy.",positive,chat,pricing,False,train
+MSG-0126,The loyalty points paid for half my order this time. Brilliant.,positive,review,pricing,False,train
+MSG-0127,"Account setup took one minute, very smooth.",positive,social,account,False,train
+MSG-0128,"Great quality curtains, they block out the light completely.",positive,email,product_quality,False,train
+MSG-0129,"Fast, simple and no fuss. This is how delivery should be.",positive,chat,delivery,False,train
+MSG-0130,"Thank you for the smooth delivery, made my week easier.",positive,review,delivery,False,train
+MSG-0131,Simple returns are why I keep buying here.,positive,social,refund,False,train
+MSG-0132,"Price was reduced at checkout automatically, did not even need a code.",positive,email,pricing,False,train
+MSG-0133,thanks for helping me merge my two old accounts,positive,chat,account,False,train
+MSG-0134,Deleting my old card from the account was simple.,positive,review,account,False,train
+MSG-0135,This is half the price of the big brands and works just as well.,positive,social,pricing,False,train
+MSG-0136,The refund went to my closed card and support sorted it as store credit quickly. Very helpful.,positive,email,refund,False,train
+MSG-0137,"Great to get a delivery on a Sunday, did not expect that.",positive,chat,delivery,False,train
+MSG-0138,The refurbished option saved me a lot and works like new.,positive,review,pricing,False,train
+MSG-0139,Ordered for a birthday and it arrived just in time. Saved the day!,positive,social,delivery,False,train
+MSG-0140,I appreciate the 60 day return window over the holidays.,positive,email,refund,False,train
+MSG-0141,"The drop off point for returns was just around the corner, so convenient.",positive,chat,refund,False,train
+MSG-0142,The new address autocomplete saves me so much time.,positive,review,account,False,train
+MSG-0143,"thanks for the quick dispatch, it shipped the same day i ordered",positive,social,delivery,False,train
+MSG-0144,Black Friday deal was genuinely good this year.,positive,email,pricing,False,train
+MSG-0145,"Love these mugs, thick and keep coffee hot longer.",positive,chat,product_quality,False,train
+MSG-0146,Fair price and honest product descriptions.,positive,review,pricing,False,train
+MSG-0147,The free sample with my order was a nice bonus.,positive,social,pricing,False,train
+MSG-0148,Quick delivery and the driver was friendly and careful with the box.,positive,email,delivery,False,train
+MSG-0149,"Value for money is excellent, five stars.",positive,chat,pricing,False,train
+MSG-0150,the plant pots are lovely and the drainage is good,positive,review,product_quality,False,train
+MSG-0151,"Strong and stable shelf, holds all my books easily.",positive,social,product_quality,False,train
+MSG-0152,"Reasonable delivery fee for next day, worth every cent.",positive,email,pricing,False,train
+MSG-0153,Account recovery was quick and secure.,positive,chat,account,False,train
+MSG-0154,"Picture frames are good quality glass, not plastic.",positive,review,product_quality,False,train
+MSG-0155,Got it in 24 hours. Honestly did not expect that from free shipping.,positive,social,delivery,False,train
+MSG-0156,These jeans fit like they were made for me.,positive,email,product_quality,False,train
+MSG-0157,"Good discount for returning customers, thank you.",positive,chat,pricing,False,train
+MSG-0158,Gym leggings are squat proof and comfy. Great buy.,positive,review,product_quality,False,train
+MSG-0159,Linking my loyalty card to my account was easy.,positive,social,account,False,train
+MSG-0160,"Everything was there, nothing missing, delivered on time.",positive,email,delivery,False,train
+MSG-0161,"Solid wood table, beautifully finished.",positive,chat,product_quality,False,train
+MSG-0162,"Secure and simple login, exactly what I want.",positive,review,account,False,train
+MSG-0163,courier was really polite and put the package in the porch like i asked,positive,social,delivery,False,train
+MSG-0164,"great quality towels, soft and very absorbent",positive,email,product_quality,False,train
+MSG-0165,Paying in instalments with no interest made this affordable for me. Thanks.,positive,chat,pricing,False,train
+MSG-0166,Two factor login was easy to set up and I feel safer.,positive,review,account,False,train
+MSG-0167,I was refunded for the late delivery without asking. Great gesture.,positive,social,refund,False,train
+MSG-0168,"The student discount is a really nice touch, thank you.",positive,email,pricing,False,train
+MSG-0169,Refunded in full including the shipping. Did not expect that.,positive,chat,refund,False,train
+MSG-0170,These batteries last much longer than my old brand.,positive,review,product_quality,False,train
+MSG-0171,Very helpful chat agent sorted my login issue fast.,positive,social,account,False,train
+MSG-0172,New app version is much faster to log in.,positive,email,account,False,train
+MSG-0173,"passkey login is so convenient, no more passwords",positive,chat,account,False,train
+MSG-0174,"Good value for money, would definitely buy again.",positive,review,pricing,False,train
+MSG-0175,Easy return and polite staff at the drop off point.,positive,social,refund,False,train
+MSG-0176,Scarf is soft and the colour is beautiful.,positive,email,product_quality,False,train
+MSG-0177,"The app remembers my sizes now, really handy.",positive,chat,account,False,train
+MSG-0178,No hassle at all getting my money back. Great company.,positive,review,refund,False,train
+MSG-0179,Price dropped a day after I bought it and you refunded the difference without me asking. Wow.,positive,social,pricing,False,train
+MSG-0180,"Great bundle deal, got three for the price of two.",positive,email,pricing,False,train
+MSG-0181,I changed the address last minute and it still came on time. Thank you.,positive,chat,delivery,False,train
+MSG-0182,Delivery guy even waited while I came down the stairs. Lovely service.,positive,review,delivery,False,train
+MSG-0183,"Express shipping was worth it, came the next morning.",positive,social,delivery,False,train
+MSG-0184,"The agent sorted my refund in one chat, great service.",positive,email,refund,False,train
+MSG-0185,Support unlocked my account in minutes. Thanks!,positive,chat,account,False,train
+MSG-0186,"delivered to my office no problem, reception signed for it",positive,review,delivery,False,train
+MSG-0187,Refund for the double charge was sorted in one day.,positive,social,refund,False,train
+MSG-0188,The charger works fast and does not overheat.,positive,email,product_quality,False,train
+MSG-0189,Bike lights are bright and easy to charge.,positive,chat,product_quality,False,train
+MSG-0190,Very clear privacy settings in the account area.,positive,review,account,False,train
+MSG-0191,Very smooth delivery experience from start to finish.,positive,social,delivery,False,train
+MSG-0192,Easy to add my partner as a second user.,positive,email,account,False,train
+MSG-0193,"No missed delivery cards this time, it came while I was home. Perfect.",positive,chat,delivery,False,train
+MSG-0194,Honestly cheaper than I expected for this quality.,positive,review,pricing,False,train
+MSG-0195,"Free shipping over 40 is easy to reach, nice policy.",positive,social,pricing,False,train
+MSG-0196,The welcome discount for new customers was a lovely surprise.,positive,email,pricing,False,train
+MSG-0197,Support was very patient explaining the account settings.,positive,chat,account,False,train
+MSG-0198,Everything arrived together and nothing was damaged. Great packing.,positive,review,delivery,False,train
+MSG-0199,"The heavy box was carried right into the hallway, very kind of the driver.",positive,social,delivery,False,train
+MSG-0200,Really like the wishlist feature in my account.,positive,email,account,False,train
+MSG-0201,"No one answers the courier hotline, I have tried all week.",negative,chat,delivery,False,train
+MSG-0202,They lost my return and blame the courier.,negative,review,refund,False,train
+MSG-0203,The same item is way cheaper in the store. Feels like a rip off.,negative,social,pricing,False,train
+MSG-0204,The baby monitor loses signal in the next room.,negative,email,product_quality,False,train
+MSG-0205,Refund took so long my card expired in the meantime.,negative,chat,refund,False,train
+MSG-0206,Sweater shrank after one gentle wash.,negative,review,product_quality,False,train
+MSG-0207,"Refund promised by email, then denied by another agent.",negative,social,refund,False,train
+MSG-0208,Parcel went back to the warehouse without even trying to deliver.,negative,email,delivery,False,train
+MSG-0209,"Promo code removed my free shipping, so I paid more.",negative,chat,pricing,False,train
+MSG-0210,My gift card disappeared from my account balance.,negative,review,account,False,train
+MSG-0211,Got a partial refund with no explanation.,negative,social,refund,False,train
+MSG-0212,The plastic smells awful and the smell will not go away.,negative,email,product_quality,False,train
+MSG-0213,Prices are fine but the extra fees make it expensive.,negative,chat,pricing,False,train
+MSG-0214,The mug cracked the first time I poured hot water.,negative,review,product_quality,False,train
+MSG-0215,Headphones crackle in the left ear.,negative,social,product_quality,False,train
+MSG-0216,My order was cancelled because of delivery issues and nobody told me.,negative,email,delivery,False,train
+MSG-0217,Delivery was late and the driver blamed me for it.,negative,chat,delivery,False,train
+MSG-0218,"Cannot remove an old address, it keeps coming back.",negative,review,account,False,train
+MSG-0219,The parcel has been out for delivery for three days.,negative,social,delivery,False,train
+MSG-0220,They locked my account after one wrong password.,negative,email,account,False,train
+MSG-0221,Desk arrived warped and the drawers do not close.,negative,chat,product_quality,False,train
+MSG-0222,Every login asks me to accept cookies and terms again.,negative,review,account,False,train
+MSG-0223,I keep getting billed for a subscription I cancelled.,negative,social,pricing,False,train
+MSG-0224,Delivery fee changed when I entered my postcode at the very end.,negative,email,pricing,False,train
+MSG-0225,Returned the shoes unworn and they claim they are used.,negative,chat,refund,False,train
+MSG-0226,"Glasses set arrived with cheap, thin glass that chipped easily.",negative,review,product_quality,False,train
+MSG-0227,Loyalty points vanished before I could use them.,negative,social,pricing,False,train
+MSG-0228,Support keeps closing my refund ticket without answering.,negative,email,refund,False,train
+MSG-0229,Card was charged before the item was even in stock.,negative,chat,pricing,False,train
+MSG-0230,Delivery got rescheduled three times. Really frustrating.,negative,review,delivery,False,train
+MSG-0231,Price per item went up when I added more to the basket.,negative,social,pricing,False,train
+MSG-0232,Wrong item delivered and the right one is nowhere to be seen.,negative,email,delivery,False,train
+MSG-0233,The lamp flickers constantly.,negative,chat,product_quality,False,train
+MSG-0234,The security questions reset themselves.,negative,review,account,False,train
+MSG-0235,Overcharged on my last order and still waiting for an answer.,negative,social,pricing,False,train
+MSG-0236,Paid full price and it went on sale the next day. No price protection.,negative,email,pricing,False,train
+MSG-0237,Refund for missing items was refused because the box weight matched.,negative,chat,refund,False,train
+MSG-0238,Business customers pay more than private ones. Unfair.,negative,review,pricing,False,train
+MSG-0239,Was charged a restocking fee nobody mentioned.,negative,social,pricing,False,train
+MSG-0240,No refund for an order that never arrived. Unbelievable.,negative,email,refund,False,train
+MSG-0241,Phone case yellowed after a month.,negative,chat,product_quality,False,train
+MSG-0242,The frying pan handle got loose.,negative,review,product_quality,False,train
+MSG-0243,Login codes arrive ten minutes after they expire.,negative,social,account,False,train
+MSG-0244,I unsubscribed and still get marketing emails every day.,negative,email,account,False,train
+MSG-0245,Courier keeps missing the time slot I booked.,negative,chat,delivery,False,train
+MSG-0246,The bundle discount disappeared when I removed one item.,negative,review,pricing,False,train
+MSG-0247,Box arrived with a big hole in the side and a scratched TV.,negative,social,delivery,False,train
+MSG-0248,The zip broke after one week of normal use.,negative,email,product_quality,False,train
+MSG-0249,"Still waiting for my order, tracking has not moved in 8 days.",negative,chat,delivery,False,train
+MSG-0250,Support reset my password but did not explain the new process.,negative,review,account,False,train
+MSG-0251,Mattress has a big dip after two months.,negative,social,product_quality,False,train
+MSG-0252,The refund was processed in another currency and I lost money.,negative,email,refund,False,train
+MSG-0253,Refund form keeps giving an error so I cannot submit it.,negative,chat,refund,False,train
+MSG-0254,The advertised free gift was not included and there is no refund for it.,negative,review,pricing,False,train
+MSG-0255,Knife is blunt out of the box.,negative,social,product_quality,False,train
+MSG-0256,They charged me for a bag at checkout. Online!,negative,email,pricing,False,train
+MSG-0257,The driver left my parcel in the rain and everything got soaked.,negative,chat,delivery,False,train
+MSG-0258,They refunded the wrong amount twice.,negative,review,refund,False,train
+MSG-0259,Delivery estimate keeps changing every day.,negative,social,delivery,False,train
+MSG-0260,Student discount stopped working and support cannot help.,negative,email,pricing,False,train
+MSG-0261,Half my order is missing and there is no second parcel on the way.,negative,chat,delivery,False,train
+MSG-0262,My name is spelled wrong on the account and I cannot edit it.,negative,review,account,False,train
+MSG-0263,The box arrived crushed and the item inside was broken.,negative,social,delivery,False,train
+MSG-0264,The kids toy broke within an hour. Cheap plastic.,negative,email,product_quality,False,train
+MSG-0265,The app keeps logging me out every few minutes.,negative,chat,account,False,train
+MSG-0266,They charge extra to pay by card. Who does that these days?,negative,review,pricing,False,train
+MSG-0267,The account merge lost all my wishlist items.,negative,social,account,False,train
+MSG-0268,Packaging was so bad the books arrived bent.,negative,email,delivery,False,train
+MSG-0269,Changed my password and now neither the old nor new one works.,negative,chat,account,False,train
+MSG-0270,Login page just spins forever.,negative,review,account,False,train
+MSG-0271,Waiting for a refund since before the holidays.,negative,social,refund,False,train
+MSG-0272,Expensive for what you get.,negative,email,pricing,False,train
+MSG-0273,Glass items arrived shattered because there was no padding.,negative,chat,delivery,False,train
+MSG-0274,Smartwatch disconnects from my phone all the time.,negative,review,product_quality,False,train
+MSG-0275,"Jacket is not waterproof at all, got soaked.",negative,social,product_quality,False,train
+MSG-0276,The pan coating is peeling already.,negative,email,product_quality,False,train
+MSG-0277,Courier was rude and threw the box over the gate.,negative,chat,delivery,False,train
+MSG-0278,The bundle cost more than buying the items separately.,negative,review,pricing,False,train
+MSG-0279,Hair dryer smells of burning plastic.,negative,social,product_quality,False,train
+MSG-0280,The box was soaking wet and the cardboard was falling apart.,negative,email,delivery,False,train
+MSG-0281,The parcel came open with items falling out.,negative,chat,delivery,False,train
+MSG-0282,My discount code says invalid even though it is still in date.,negative,review,pricing,False,train
+MSG-0283,I was charged a return fee that is not in the policy.,negative,social,refund,False,train
+MSG-0284,I had to call five times about the same refund.,negative,email,refund,False,train
+MSG-0285,They asked me for photos three times and still no refund.,negative,chat,refund,False,train
+MSG-0286,The verification email ends up nowhere.,negative,review,account,False,train
+MSG-0287,The extended warranty was added to my basket without me choosing it.,negative,social,pricing,False,train
+MSG-0288,Order 3820 still not here after 12 days.,negative,email,delivery,False,train
+MSG-0289,They charged me again after I returned the item.,negative,chat,refund,False,train
+MSG-0290,"price increases every month, i cant keep up anymore",negative,review,pricing,False,train
+MSG-0291,"Product looks used, with scratches and fingerprints.",negative,social,product_quality,False,train
+MSG-0292,Waiting six weeks for money back is not acceptable.,negative,email,refund,False,train
+MSG-0293,Lid does not fit the pot properly.,negative,chat,product_quality,False,train
+MSG-0294,They lost my parcel and support only says to wait.,negative,review,delivery,False,train
+MSG-0295,"Long wait, no updates, no refund.",negative,social,refund,False,train
+MSG-0296,Package left with a neighbour I do not know.,negative,email,delivery,False,train
+MSG-0297,Parcel was delivered to a locker I never chose.,negative,chat,delivery,False,train
+MSG-0298,Account was locked for no reason and support is slow.,negative,review,account,False,train
+MSG-0299,Agent promised a refund on the phone but nothing happened.,negative,social,refund,False,train
+MSG-0300,My saved card was charged without me confirming.,negative,email,account,False,train
+MSG-0301,Notifications are on even though I turned them off twice.,negative,chat,account,False,train
+MSG-0302,"The coupon only works on full price items, which is not stated anywhere.",negative,review,pricing,False,train
+MSG-0303,My return got lost and now nobody takes responsibility.,negative,social,refund,False,train
+MSG-0304,The quoted delivery price doubled for a bigger box.,negative,email,pricing,False,train
+MSG-0305,The new login process is confusing and takes too long.,negative,chat,account,False,train
+MSG-0306,Small order fee is ridiculous.,negative,review,pricing,False,train
+MSG-0307,The fee for changing my order is unreasonable.,negative,social,pricing,False,train
+MSG-0308,Sale price was not applied at checkout.,negative,email,pricing,False,train
+MSG-0309,The account settings page does not save anything.,negative,chat,account,False,train
+MSG-0310,Refurbished price is almost the same as new. Pointless.,negative,review,pricing,False,train
+MSG-0311,Password reset link says expired every single time.,negative,social,account,False,train
+MSG-0312,Bedsheet ripped at the corner after a few washes.,negative,email,product_quality,False,train
+MSG-0313,They deducted shipping from my refund for a faulty item.,negative,chat,refund,False,train
+MSG-0314,Paint on the shelf chipped as soon as I assembled it.,negative,review,product_quality,False,train
+MSG-0315,Refund for my cancelled order still not processed.,negative,social,refund,False,train
+MSG-0316,Drill battery will not hold a charge.,negative,email,product_quality,False,train
+MSG-0317,Jeans faded badly after the first wash.,negative,chat,product_quality,False,train
+MSG-0318,The app crashes when I open my account page.,negative,review,account,False,train
+MSG-0319,They refuse refunds on gifts even with the order number.,negative,social,refund,False,train
+MSG-0320,I cannot log in and the reset email never comes.,negative,email,account,False,train
+MSG-0321,Courier marked it as delivered but nothing came.,negative,chat,delivery,False,train
+MSG-0322,The courier refuses to deliver to my floor and leaves it in the lobby.,negative,review,delivery,False,train
+MSG-0323,Account was deleted without my permission.,negative,social,account,False,train
+MSG-0324,I have waited a month for my refund and still nothing.,negative,email,refund,False,train
+MSG-0325,Subscription price went up without any notice.,negative,chat,pricing,False,train
+MSG-0326,They took 30 percent off my refund as a handling fee.,negative,review,refund,False,train
+MSG-0327,"cant log in on the app but website works, so annoying",negative,social,account,False,train
+MSG-0328,Delivery was supposed to be before Christmas and it came in January.,negative,email,delivery,False,train
+MSG-0329,Product was more expensive in my account than when logged out.,negative,chat,pricing,False,train
+MSG-0330,the fabric is so thin you can see through it,negative,review,product_quality,False,train
+MSG-0331,I was charged twice for the same order.,negative,social,pricing,False,train
+MSG-0332,My subscription shows active but the account says no plan.,negative,email,account,False,train
+MSG-0333,Toaster burns one side and leaves the other raw.,negative,chat,product_quality,False,train
+MSG-0334,Refund declined because the tag was removed for trying it on.,negative,review,refund,False,train
+MSG-0335,"Shipping to my region is always late, this time over two weeks.",negative,social,delivery,False,train
+MSG-0336,The membership fee renewed without any reminder.,negative,email,pricing,False,train
+MSG-0337,Two accounts were created with my email and now nothing works.,negative,chat,account,False,train
+MSG-0338,"Return window is too short, only 14 days.",negative,review,refund,False,train
+MSG-0339,No way to return items bought on sale. Bad policy.,negative,social,refund,False,train
+MSG-0340,The suitcase wheel broke on the first trip.,negative,email,product_quality,False,train
+MSG-0341,Return label cost more than the item.,negative,chat,refund,False,train
+MSG-0342,The trial converted to paid a day earlier than they said.,negative,review,pricing,False,train
+MSG-0343,I get logged out in the middle of checkout and lose my basket.,negative,social,account,False,train
+MSG-0344,My refund went to someone else's account apparently.,negative,email,refund,False,train
+MSG-0345,The delivery window was all day and nobody came.,negative,chat,delivery,False,train
+MSG-0346,Earrings turned my ears green.,negative,review,product_quality,False,train
+MSG-0347,i keep getting a session expired error,negative,social,account,False,train
+MSG-0348,Hidden service fee appeared on the last page of checkout.,negative,email,pricing,False,train
+MSG-0349,Still no refund for the double charge from last month.,negative,chat,refund,False,train
+MSG-0350,Furniture delivery came with a broken leg on the table.,negative,review,delivery,False,train
+MSG-0351,The voucher expired after only two days.,negative,social,pricing,False,train
+MSG-0352,Shipping costs more than the product itself. Not okay.,negative,email,pricing,False,train
+MSG-0353,The chat bot just loops when I ask about my refund.,negative,chat,refund,False,train
+MSG-0354,Face login stopped working on the new app.,negative,review,account,False,train
+MSG-0355,Return was accepted but the refund never started.,negative,social,refund,False,train
+MSG-0356,Ordered a birthday gift and it arrived after the birthday. Very disappointing.,negative,email,delivery,False,train
+MSG-0357,Bag handle ripped off the first time I used it.,negative,chat,product_quality,False,train
+MSG-0358,I had to drive to a depot 30 minutes away to collect my parcel.,negative,review,delivery,False,train
+MSG-0359,Return drop off point refused my parcel.,negative,social,refund,False,train
+MSG-0360,Account recovery asks for a phone number I no longer have.,negative,email,account,False,train
+MSG-0361,The address on the label was wrong even though mine is correct in the account.,negative,chat,delivery,False,train
+MSG-0362,I returned two items and only got money for one.,negative,review,refund,False,train
+MSG-0363,Store credit was given instead of the cash refund I asked for.,negative,social,refund,False,train
+MSG-0364,They say they never received my return but I have proof of postage.,negative,email,refund,False,train
+MSG-0365,The refund status page has been broken for days.,negative,chat,refund,False,train
+MSG-0366,"Tracking link does not work at all, no idea where my order is.",negative,review,delivery,False,train
+MSG-0367,Cannot sign in with my old login method after the update.,negative,social,account,False,train
+MSG-0368,The payment failed but I was still charged.,negative,email,pricing,False,train
+MSG-0369,I keep getting emails for an account I never created.,negative,chat,account,False,train
+MSG-0370,The chair wobbles even with all screws tight.,negative,review,product_quality,False,train
+MSG-0371,They want me to pay to send back an item they sent wrong.,negative,social,refund,False,train
+MSG-0372,Every time I update my card details it shows an error.,negative,email,account,False,train
+MSG-0373,Refund was sent as a voucher that expires in a month.,negative,chat,refund,False,train
+MSG-0374,Missed delivery card left even though I was home all day.,negative,review,delivery,False,train
+MSG-0375,the keyboard keys started sticking after a week,negative,social,product_quality,False,train
+MSG-0376,I was charged tax twice on my invoice.,negative,email,pricing,False,train
+MSG-0377,Boots let water in through the stitching.,negative,chat,product_quality,False,train
+MSG-0378,The driver damaged my gate while reversing and drove off.,negative,review,delivery,False,train
+MSG-0379,Missing parts in the flat pack box.,negative,social,product_quality,False,train
+MSG-0380,My order history is empty after the update.,negative,email,account,False,train
+MSG-0381,I cannot find any way to request a refund in the app.,negative,chat,refund,False,train
+MSG-0382,Coffee machine leaks and makes weak coffee.,negative,review,product_quality,False,train
+MSG-0383,Sofa cushions went flat within a month.,negative,social,product_quality,False,train
+MSG-0384,My loyalty points vanished from my account.,negative,email,account,False,train
+MSG-0385,My saved addresses disappeared from my account.,negative,chat,account,False,train
+MSG-0386,Currency conversion fees were not mentioned anywhere.,negative,review,pricing,False,train
+MSG-0387,Prices went up but the quality went down.,negative,social,pricing,False,train
+MSG-0388,The membership is not worth the price anymore.,negative,email,pricing,False,train
+MSG-0389,The shoes are much smaller than the size guide says.,negative,chat,product_quality,False,train
+MSG-0390,My account got hacked and support took four days to reply.,negative,review,account,False,train
+MSG-0391,Seams on the shirt came apart after two washes.,negative,social,product_quality,False,train
+MSG-0392,Charged in the wrong currency and lost money on the exchange.,negative,email,pricing,False,train
+MSG-0393,Instalment plan had a hidden interest charge.,negative,chat,pricing,False,train
+MSG-0394,My parcel is two weeks late and nobody replies to my emails.,negative,review,delivery,False,train
+MSG-0395,The rug sheds fibres everywhere.,negative,social,product_quality,False,train
+MSG-0396,Tracking says delivered to a city I have never been to.,negative,email,delivery,False,train
+MSG-0397,My order is stuck at customs and no one can tell me why.,negative,chat,delivery,False,train
+MSG-0398,"Invoices are missing from my account, I need them for work.",negative,review,account,False,train
+MSG-0399,i got charged for a cancelled order and its been a week,negative,social,pricing,False,train
+MSG-0400,The privacy settings are hidden and hard to find.,negative,email,account,False,train
+MSG-0401,Collection point closed before the time on the notice.,negative,chat,delivery,False,train
+MSG-0402,Refund went to an old card that is closed.,negative,review,refund,False,train
+MSG-0403,Plant pot cracked in the first frost.,negative,social,product_quality,False,train
+MSG-0404,Fan makes a loud rattling noise.,negative,email,product_quality,False,train
+MSG-0405,The gift card balance was not applied and I paid the full amount.,negative,chat,pricing,False,train
+MSG-0406,Returned the item three weeks ago and the status still says pending.,negative,review,refund,False,train
+MSG-0407,The safe place option was ignored again.,negative,social,delivery,False,train
+MSG-0408,i paid for next day delivery and it took 4 days,negative,email,delivery,False,train
+MSG-0409,"Nobody told me the order was delayed, I took the day off for nothing.",negative,chat,delivery,False,train
+MSG-0410,The towels are rough and do not absorb water.,negative,review,product_quality,False,train
+MSG-0411,The update deleted my saved payment methods without telling me.,negative,social,account,False,train
+MSG-0412,Third time this month that a delivery has been late.,negative,email,delivery,False,train
+MSG-0413,"Curtains are see through, not blackout as advertised.",negative,chat,product_quality,False,train
+MSG-0414,The charger stopped working after three days.,negative,review,product_quality,False,train
+MSG-0415,The refund portal says my order is not eligible. It is.,negative,social,refund,False,train
+MSG-0416,Too expensive compared to other shops.,negative,email,pricing,False,train
+MSG-0417,Cable stopped charging after a month.,negative,chat,product_quality,False,train
+MSG-0418,I was charged for express shipping but got standard.,negative,review,pricing,False,train
+MSG-0419,The account page shows a blank screen on my tablet.,negative,social,account,False,train
+MSG-0420,The dress fabric pills already.,negative,email,product_quality,False,train
+MSG-0421,The price on my receipt does not match the price at checkout.,negative,chat,pricing,False,train
+MSG-0422,refund was promised in 5 days its now day 20,negative,review,refund,False,train
+MSG-0423,Courier claims I refused the parcel. I never saw anyone.,negative,social,delivery,False,train
+MSG-0424,still havent got my refund and support says its with the bank,negative,email,refund,False,train
+MSG-0425,"I can't delete my account, there is no option anywhere.",negative,chat,account,False,train
+MSG-0426,The courier asked me to pay a fee at the door that I never heard about.,negative,review,delivery,False,train
+MSG-0427,Delivery van blocked my driveway for half an hour.,negative,social,delivery,False,train
+MSG-0428,"driver didnt even knock, just left a note and went",negative,email,delivery,False,train
+MSG-0429,Kettle leaks from the bottom.,negative,chat,product_quality,False,train
+MSG-0430,Support cannot find my account even with my order number.,negative,review,account,False,train
+MSG-0431,The account app is slow and keeps freezing.,negative,social,account,False,train
+MSG-0432,Two factor code never arrives by text.,negative,email,account,False,train
+MSG-0433,Password rules are so strict I cannot make a password.,negative,chat,account,False,train
+MSG-0434,The order took three weeks even with express shipping.,negative,review,delivery,False,train
+MSG-0435,I waited in all day for a delivery that was never scheduled.,negative,social,delivery,False,train
+MSG-0436,Black Friday deal was just the normal price with a red label.,negative,email,pricing,False,train
+MSG-0437,The app forgets my language and goes back to the default.,negative,chat,account,False,train
+MSG-0438,Quality has really gone down compared to last year.,negative,review,product_quality,False,train
+MSG-0439,The return label never arrived in my email.,negative,social,refund,False,train
+MSG-0440,Blender motor burnt out after a few uses.,negative,email,product_quality,False,train
+MSG-0441,Can I pay later?,neutral,chat,pricing,False,train
+MSG-0442,Do I need to clean an item before returning it?,neutral,review,refund,False,train
+MSG-0443,Do large items need two people to deliver?,neutral,social,delivery,False,train
+MSG-0444,Can I use the same account in the app and website?,neutral,email,account,False,train
+MSG-0445,Are spare parts available for the blender?,neutral,chat,product_quality,False,train
+MSG-0446,How do I return an order that came in two boxes?,neutral,review,refund,False,train
+MSG-0447,Can I use the hair dryer abroad?,neutral,social,product_quality,False,train
+MSG-0448,Is the mattress suitable for side sleepers?,neutral,email,product_quality,False,train
+MSG-0449,Do you ship to islands?,neutral,chat,delivery,False,train
+MSG-0450,What is the warranty on the drill?,neutral,review,product_quality,False,train
+MSG-0451,Can I send orders to several addresses from one account?,neutral,social,account,False,train
+MSG-0452,how do i print the return label,neutral,email,refund,False,train
+MSG-0453,Is the table solid wood or veneer?,neutral,chat,product_quality,False,train
+MSG-0454,Can the pan go in the oven?,neutral,review,product_quality,False,train
+MSG-0455,Is a refund possible after the warranty starts?,neutral,social,refund,False,train
+MSG-0456,Can I merge two accounts?,neutral,email,account,False,train
+MSG-0457,How do I apply a promo code?,neutral,chat,pricing,False,train
+MSG-0458,Do you refund cancelled pre orders right away?,neutral,review,refund,False,train
+MSG-0459,Can I choose a delivery day?,neutral,social,delivery,False,train
+MSG-0460,Can I turn off marketing emails?,neutral,email,account,False,train
+MSG-0461,Do you offer click and collect?,neutral,chat,delivery,False,train
+MSG-0462,Is the duvet suitable for summer?,neutral,review,product_quality,False,train
+MSG-0463,Is my payment data stored securely?,neutral,social,account,False,train
+MSG-0464,Are the curtains sold as a pair?,neutral,email,product_quality,False,train
+MSG-0465,What is the refund time for card payments?,neutral,chat,refund,False,train
+MSG-0466,Is the price per item or per pack?,neutral,review,pricing,False,train
+MSG-0467,Can someone else sign for my parcel?,neutral,social,delivery,False,train
+MSG-0468,What size should I pick if I am between sizes?,neutral,email,product_quality,False,train
+MSG-0469,How do I update the app to the latest version?,neutral,chat,account,False,train
+MSG-0470,How long until the refund shows in my bank?,neutral,review,refund,False,train
+MSG-0471,Can I cancel my return request?,neutral,social,refund,False,train
+MSG-0472,Does the price include assembly?,neutral,email,pricing,False,train
+MSG-0473,Can I recover a deleted account?,neutral,chat,account,False,train
+MSG-0474,Is the knife set dishwasher safe?,neutral,review,product_quality,False,train
+MSG-0475,What is the thread count of these sheets?,neutral,social,product_quality,False,train
+MSG-0476,How do I update my billing address?,neutral,email,account,False,train
+MSG-0477,Does the jacket have inside pockets?,neutral,chat,product_quality,False,train
+MSG-0478,When does the summer sale start?,neutral,review,pricing,False,train
+MSG-0479,Is it possible to deliver to my work address?,neutral,social,delivery,False,train
+MSG-0480,Where do I find my invoices?,neutral,email,account,False,train
+MSG-0481,Can I change my security questions?,neutral,chat,account,False,train
+MSG-0482,Does this vacuum work on carpets?,neutral,review,product_quality,False,train
+MSG-0483,Is there an option for evening delivery?,neutral,social,delivery,False,train
+MSG-0484,What happens to my orders if I close my account?,neutral,email,account,False,train
+MSG-0485,Are there discounts for bulk orders?,neutral,chat,pricing,False,train
+MSG-0486,Do refunds include taxes?,neutral,review,refund,False,train
+MSG-0487,Is delivery tracked for all orders?,neutral,social,delivery,False,train
+MSG-0488,How do I switch from a personal to a business account?,neutral,email,account,False,train
+MSG-0489,My tracking says out for delivery today.,neutral,chat,delivery,False,train
+MSG-0490,How do I edit a saved address?,neutral,review,account,False,train
+MSG-0491,What is the weight limit of the chair?,neutral,social,product_quality,False,train
+MSG-0492,Can I set a default delivery address?,neutral,email,account,False,train
+MSG-0493,How long is the charging cable?,neutral,chat,product_quality,False,train
+MSG-0494,How long does standard delivery take?,neutral,review,delivery,False,train
+MSG-0495,Can I exchange instead of return?,neutral,social,refund,False,train
+MSG-0496,Can I get my order delivered to a neighbour?,neutral,email,delivery,False,train
+MSG-0497,Is it possible to split my order into two deliveries?,neutral,chat,delivery,False,train
+MSG-0498,Is the backpack suitable for a 15 inch laptop?,neutral,review,product_quality,False,train
+MSG-0499,What is the refund policy for electronics?,neutral,social,refund,False,train
+MSG-0500,How long is a promo code valid?,neutral,email,pricing,False,train
+MSG-0501,Do you deliver on weekends?,neutral,chat,delivery,False,train
+MSG-0502,Can I log in with my phone instead of a password?,neutral,review,account,False,train
+MSG-0503,Do you deliver to parcel lockers?,neutral,social,delivery,False,train
+MSG-0504,Can I share my account with family?,neutral,email,account,False,train
+MSG-0505,Can I return online orders to a store?,neutral,chat,refund,False,train
+MSG-0506,Do you deliver to military addresses?,neutral,review,delivery,False,train
+MSG-0507,How do I contact support about my account?,neutral,social,account,False,train
+MSG-0508,When are new deals released each week?,neutral,email,pricing,False,train
+MSG-0509,How do I set up two factor login?,neutral,chat,account,False,train
+MSG-0510,I am moving house next week. Should I update my address first?,neutral,review,delivery,False,train
+MSG-0511,Where can I see my wishlist?,neutral,social,account,False,train
+MSG-0512,Can I store my sizes in my profile?,neutral,email,account,False,train
+MSG-0513,What is the screen size of this tablet?,neutral,chat,product_quality,False,train
+MSG-0514,The order says dispatched. How long until it arrives?,neutral,review,delivery,False,train
+MSG-0515,How are heavy items delivered to upper floors?,neutral,social,delivery,False,train
+MSG-0516,How do I add a second user to my account?,neutral,email,account,False,train
+MSG-0517,Is there a discount for nurses or teachers?,neutral,chat,pricing,False,train
+MSG-0518,Can I return a mattress after sleeping on it?,neutral,review,refund,False,train
+MSG-0519,Are these towels cotton or microfibre?,neutral,social,product_quality,False,train
+MSG-0520,Is the water bottle BPA free?,neutral,email,product_quality,False,train
+MSG-0521,Do you deliver on Sundays in rural areas?,neutral,chat,delivery,False,train
+MSG-0522,What age do you need to be to open an account?,neutral,review,account,False,train
+MSG-0523,Can I get account alerts by email?,neutral,social,account,False,train
+MSG-0524,Where do I find my account number?,neutral,email,account,False,train
+MSG-0525,Do you deliver to PO boxes?,neutral,chat,delivery,False,train
+MSG-0526,What is the sole of the boots made from?,neutral,review,product_quality,False,train
+MSG-0527,Are there any fees for international cards?,neutral,social,pricing,False,train
+MSG-0528,Can I pick up my order in a store instead?,neutral,email,delivery,False,train
+MSG-0529,How long do I have to return a faulty product?,neutral,chat,refund,False,train
+MSG-0530,"My tracking number has two parts, which one do I use?",neutral,review,delivery,False,train
+MSG-0531,What colour is the inside of the bag?,neutral,social,product_quality,False,train
+MSG-0532,Can I get delivery updates by email instead of text?,neutral,email,delivery,False,train
+MSG-0533,Is the displayed price per month or per year?,neutral,chat,pricing,False,train
+MSG-0534,Is the frying pan PFAS free?,neutral,review,product_quality,False,train
+MSG-0535,Can I send several returns in one parcel?,neutral,social,refund,False,train
+MSG-0536,Is express delivery available to my postcode?,neutral,email,delivery,False,train
+MSG-0537,How can I see which devices are logged in?,neutral,chat,account,False,train
+MSG-0538,Are prices lower in the app?,neutral,review,pricing,False,train
+MSG-0539,How do I change my phone number?,neutral,social,account,False,train
+MSG-0540,Is the return window longer over Christmas?,neutral,email,refund,False,train
+MSG-0541,Is the sofa fabric stain resistant?,neutral,chat,product_quality,False,train
+MSG-0542,Is this pan safe for induction hobs?,neutral,review,product_quality,False,train
+MSG-0543,What happens to my loyalty points if I return something?,neutral,social,refund,False,train
+MSG-0544,Do I need to include the receipt in the box?,neutral,email,refund,False,train
+MSG-0545,Is this jumper 100 percent wool?,neutral,chat,product_quality,False,train
+MSG-0546,How do I return an item with a missing tag?,neutral,review,refund,False,train
+MSG-0547,Do refurbished items cost less?,neutral,social,pricing,False,train
+MSG-0548,How do loyalty points convert to money?,neutral,email,pricing,False,train
+MSG-0549,Is the phone case compatible with wireless charging?,neutral,chat,product_quality,False,train
+MSG-0550,Can I return an item I bought on sale?,neutral,review,refund,False,train
+MSG-0551,Is the sale price applied automatically?,neutral,social,pricing,False,train
+MSG-0552,How are refunds handled for gift cards?,neutral,email,refund,False,train
+MSG-0553,How do I track my order?,neutral,chat,delivery,False,train
+MSG-0554,Who pays for returning a wrong item?,neutral,review,refund,False,train
+MSG-0555,Is assembly needed for the chair?,neutral,social,product_quality,False,train
+MSG-0556,Is the plant pot frost proof?,neutral,email,product_quality,False,train
+MSG-0557,Can the parcel be left in my garage?,neutral,chat,delivery,False,train
+MSG-0558,Do you ship internationally?,neutral,review,delivery,False,train
+MSG-0559,How do I change the email on my account?,neutral,social,account,False,train
+MSG-0560,Can I get store credit instead of a refund?,neutral,email,refund,False,train
+MSG-0561,how do i reset my password,neutral,chat,account,False,train
+MSG-0562,Can I pay with a bank transfer?,neutral,review,pricing,False,train
+MSG-0563,Do you charge for returns?,neutral,social,pricing,False,train
+MSG-0564,Can I see past prices for an item?,neutral,email,pricing,False,train
+MSG-0565,How do I set a safe place for my parcel?,neutral,chat,delivery,False,train
+MSG-0566,Is there a charge for having a return collected?,neutral,review,delivery,False,train
+MSG-0567,Will customs fees apply when shipping abroad?,neutral,social,delivery,False,train
+MSG-0568,How do I delete my account?,neutral,email,account,False,train
+MSG-0569,do you have a referral discount,neutral,chat,pricing,False,train
+MSG-0570,Do your prices include tax?,neutral,review,pricing,False,train
+MSG-0571,does the driver call before arriving,neutral,social,delivery,False,train
+MSG-0572,Is the delivery date on the order confirmation a guarantee?,neutral,email,delivery,False,train
+MSG-0573,Is there a cut off time for same day dispatch?,neutral,chat,delivery,False,train
+MSG-0574,Can I return an opened item?,neutral,review,refund,False,train
+MSG-0575,How heavy is this suitcase?,neutral,social,product_quality,False,train
+MSG-0576,What payment methods do you accept?,neutral,email,pricing,False,train
+MSG-0577,do you accept gift cards online,neutral,chat,pricing,False,train
+MSG-0578,Is there a student discount?,neutral,review,pricing,False,train
+MSG-0579,Do you have a loyalty programme?,neutral,social,pricing,False,train
+MSG-0580,What are your customer service hours?,neutral,email,account,False,train
+MSG-0581,What happens if I am not home for the delivery?,neutral,chat,delivery,False,train
+MSG-0582,Is tax added for orders from abroad?,neutral,review,pricing,False,train
+MSG-0583,How do I change my date of birth on the account?,neutral,social,account,False,train
+MSG-0584,How much is shipping to another country?,neutral,email,pricing,False,train
+MSG-0585,Can I get a refund for a late delivery?,neutral,chat,refund,False,train
+MSG-0586,What is your return window?,neutral,review,refund,False,train
+MSG-0587,Can I return part of an order?,neutral,social,refund,False,train
+MSG-0588,What is the battery life of these headphones?,neutral,email,product_quality,False,train
+MSG-0589,How long does the mattress take to expand?,neutral,chat,product_quality,False,train
+MSG-0590,Is there a fee for paying in instalments?,neutral,review,pricing,False,train
+MSG-0591,What does refund pending mean?,neutral,social,refund,False,train
+MSG-0592,Can I see my order history from before I made an account?,neutral,email,account,False,train
+MSG-0593,Can the mugs go in the dishwasher?,neutral,chat,product_quality,False,train
+MSG-0594,How much is the membership per year?,neutral,review,pricing,False,train
+MSG-0595,What age is this toy suitable for?,neutral,social,product_quality,False,train
+MSG-0596,Is return shipping free?,neutral,email,refund,False,train
+MSG-0597,How do I download my personal data?,neutral,chat,account,False,train
+MSG-0598,What is the maximum parcel size you deliver?,neutral,review,delivery,False,train
+MSG-0599,Do employees get a discount?,neutral,social,pricing,False,train
+MSG-0600,Can I return items bought in store by post?,neutral,email,refund,False,train
+MSG-0601,What voltage does the charger use?,neutral,chat,product_quality,False,train
+MSG-0602,Are the earrings real silver?,neutral,review,product_quality,False,train
+MSG-0603,Where do I drop off a return?,neutral,social,refund,False,train
+MSG-0604,Can I change my username?,neutral,email,account,False,train
+MSG-0605,Do I need an account to track an order?,neutral,chat,account,False,train
+MSG-0606,What proof do I need for a faulty item?,neutral,review,refund,False,train
+MSG-0607,What is the cheapest delivery option?,neutral,social,pricing,False,train
+MSG-0608,Is it possible to change the account language?,neutral,email,account,False,train
+MSG-0609,How often do prices change?,neutral,chat,pricing,False,train
+MSG-0610,Can I return a custom made item?,neutral,review,refund,False,train
+MSG-0611,How will I know you received my return?,neutral,social,refund,False,train
+MSG-0612,Are there items that cannot be returned?,neutral,email,refund,False,train
+MSG-0613,Can I return digital products?,neutral,chat,refund,False,train
+MSG-0614,What material is the handle made from?,neutral,review,product_quality,False,train
+MSG-0615,How many watts is this kettle?,neutral,social,product_quality,False,train
+MSG-0616,Do you deliver to student halls?,neutral,email,delivery,False,train
+MSG-0617,Can I get a quote for a large order?,neutral,chat,pricing,False,train
+MSG-0618,Do you remove packaging after furniture delivery?,neutral,review,delivery,False,train
+MSG-0619,How do I set up a passkey?,neutral,social,account,False,train
+MSG-0620,Do you offer price matching?,neutral,email,pricing,False,train
+MSG-0621,Is there a restocking fee?,neutral,chat,refund,False,train
+MSG-0622,How loud is the fan on the highest setting?,neutral,review,product_quality,False,train
+MSG-0623,Do I need the original box to return an item?,neutral,social,refund,False,train
+MSG-0624,How do I check my refund status?,neutral,email,refund,False,train
+MSG-0625,Where can I see my past orders?,neutral,chat,account,False,train
+MSG-0626,How do I add a gift card to my account?,neutral,review,account,False,train
+MSG-0627,Can I change from standard to express after ordering?,neutral,social,delivery,False,train
+MSG-0628,Will the courier take away my old appliance?,neutral,email,delivery,False,train
+MSG-0629,Do you price match your own store?,neutral,chat,pricing,False,train
+MSG-0630,How long does account verification take?,neutral,review,account,False,train
+MSG-0631,Will you deliver during public holidays?,neutral,social,delivery,False,train
+MSG-0632,Is the shelf wall mounted or free standing?,neutral,email,product_quality,False,train
+MSG-0633,How do I see my loyalty points balance?,neutral,chat,account,False,train
+MSG-0634,Do the gloves work with touch screens?,neutral,review,product_quality,False,train
+MSG-0635,Where do I manage my subscriptions?,neutral,social,account,False,train
+MSG-0636,Where do I enter a referral code?,neutral,email,account,False,train
+MSG-0637,Can I change the delivery address after placing my order?,neutral,chat,delivery,False,train
+MSG-0638,Can I save two delivery addresses?,neutral,review,account,False,train
+MSG-0639,What happens if my return is lost in the post?,neutral,social,refund,False,train
+MSG-0640,How do I clean the coffee machine?,neutral,email,product_quality,False,train
+MSG-0641,Will this item go on sale soon?,neutral,chat,pricing,False,train
+MSG-0642,Can I reserve a sale price for later?,neutral,review,pricing,False,train
+MSG-0643,Will I get a refund on the shipping cost?,neutral,social,refund,False,train
+MSG-0644,How do I unsubscribe from text messages?,neutral,email,account,False,train
+MSG-0645,What is the price for next day delivery?,neutral,chat,pricing,False,train
+MSG-0646,How do I change the name on my account?,neutral,review,account,False,train
+MSG-0647,Is this jacket waterproof or only water resistant?,neutral,social,product_quality,False,train
+MSG-0648,How do I contact the courier directly?,neutral,email,delivery,False,train
+MSG-0649,are these shoes true to size,neutral,chat,product_quality,False,train
+MSG-0650,Can I return a gift without a receipt?,neutral,review,refund,False,train
+MSG-0651,Can I change my delivery slot?,neutral,social,delivery,False,train
+MSG-0652,Will I get a text before the delivery?,neutral,email,delivery,False,train
+MSG-0653,Can I get an invoice with VAT shown?,neutral,chat,pricing,False,train
+MSG-0654,Does the bundle price change if I remove an item?,neutral,review,pricing,False,train
+MSG-0655,How much is the extended warranty?,neutral,social,pricing,False,train
+MSG-0656,Is there a deadline to ship the return after I request it?,neutral,email,refund,False,train
+MSG-0657,Where is the returns form?,neutral,chat,refund,False,train
+MSG-0658,What does in transit mean on the tracking page?,neutral,review,delivery,False,train
+MSG-0659,How do I return a large item like a sofa?,neutral,social,refund,False,train
+MSG-0660,does this rug have a non slip backing,neutral,email,product_quality,False,train
+MSG-0661,What should I write on the return form?,neutral,chat,refund,False,train
+MSG-0662,Are deliveries contactless?,neutral,review,delivery,False,train
+MSG-0663,Will I be charged when I order or when it ships?,neutral,social,pricing,False,train
+MSG-0664,Does the lamp include a bulb?,neutral,email,product_quality,False,train
+MSG-0665,Can the speaker be used outdoors?,neutral,chat,product_quality,False,train
+MSG-0666,Is there a charge for changing my order?,neutral,review,pricing,False,train
+MSG-0667,How many cups does the coffee machine make?,neutral,social,product_quality,False,train
+MSG-0668,How do I change my communication preferences?,neutral,email,account,False,train
+MSG-0669,Is the bag machine washable?,neutral,chat,product_quality,False,train
+MSG-0670,Is the return label prepaid?,neutral,review,refund,False,train
+MSG-0671,How do I link my loyalty card to my account?,neutral,social,account,False,train
+MSG-0672,What does RRP mean on your site?,neutral,email,pricing,False,train
+MSG-0673,Do I get a refund email confirmation?,neutral,chat,refund,False,train
+MSG-0674,Can I return bundles in parts?,neutral,review,refund,False,train
+MSG-0675,What time does the courier usually arrive in my area?,neutral,social,delivery,False,train
+MSG-0676,Is the dress lined?,neutral,email,product_quality,False,train
+MSG-0677,How do I turn on face login in the app?,neutral,chat,account,False,train
+MSG-0678,does a refund include the gift wrap fee,neutral,review,refund,False,train
+MSG-0679,Do members get free express shipping?,neutral,social,pricing,False,train
+MSG-0680,How do I remove a saved card?,neutral,email,account,False,train
+MSG-0681,"What a treat, my birthday gift arrived a week after my birthday.",sarcastic_negative,chat,delivery,True,train
+MSG-0682,"What a bargain, a phone case that cracks if you look at it.",sarcastic_negative,review,product_quality,True,train
+MSG-0683,"Great, I cannot delete my account. I can check out any time but never leave.",sarcastic_negative,social,account,True,train
+MSG-0684,"Wonderful, my coupon expired the day it arrived. Very generous.",sarcastic_negative,email,pricing,True,train
+MSG-0685,"Amazing towels, they dry nothing at all.",sarcastic_negative,chat,product_quality,True,train
+MSG-0686,"Superb, the account page is a lovely blank white screen.",sarcastic_negative,review,account,True,train
+MSG-0687,"Oh great, my parcel took a scenic tour of the country for three weeks.",sarcastic_negative,social,delivery,True,train
+MSG-0688,"Brilliant, my refund reference number does not exist. Very reassuring.",sarcastic_negative,email,refund,True,train
+MSG-0689,"Wonderful, flat pack furniture with half the screws. A fun puzzle.",sarcastic_negative,chat,product_quality,True,train
+MSG-0690,Nice of you to delete my account without asking. Saves me time.,sarcastic_negative,review,account,True,train
+MSG-0691,"Wow, three missed delivery cards while I sat at home. Impressive magic.",sarcastic_negative,social,delivery,True,train
+MSG-0692,"Great security, one wrong password and locked for a day.",sarcastic_negative,email,account,True,train
+MSG-0693,"Such good value, I paid more for the sale version.",sarcastic_negative,chat,pricing,True,train
+MSG-0694,Really enjoying my daily call about the same refund. Great hobby.,sarcastic_negative,review,refund,True,train
+MSG-0695,"Such a reliable courier, reliably late every single time.",sarcastic_negative,social,delivery,True,train
+MSG-0696,Love the surprise of never knowing which day my order will come.,sarcastic_negative,email,delivery,True,train
+MSG-0697,Brilliant idea to leave a TV on the pavement. Very trusting.,sarcastic_negative,chat,delivery,True,train
+MSG-0698,Really love waiting in all day for nothing. Best use of a day off.,sarcastic_negative,review,delivery,True,train
+MSG-0699,"Oh lovely, my parcel is on holiday somewhere without me.",sarcastic_negative,social,delivery,True,train
+MSG-0700,Nothing says loyalty reward like charging old customers more.,sarcastic_negative,email,pricing,True,train
+MSG-0701,"Great value, a premium price for a product that falls apart.",sarcastic_negative,chat,pricing,True,train
+MSG-0702,"Brilliant battery life, a full hour if I do not touch it.",sarcastic_negative,review,product_quality,True,train
+MSG-0703,"Perfect, locked out of my account again. Exactly how I wanted to spend my evening.",sarcastic_negative,social,account,True,train
+MSG-0704,"Fantastic, the price is lower when I am logged out. Loyal customers pay more, got it.",sarcastic_negative,email,pricing,True,train
+MSG-0705,Thanks for the price drop the day after I bought it. Perfect timing.,sarcastic_negative,chat,pricing,True,train
+MSG-0706,Love how the price per item goes up when I buy more. Very logical.,sarcastic_negative,review,pricing,True,train
+MSG-0707,"Wonderful, the safe place I chose was ignored. Again.",sarcastic_negative,social,delivery,True,train
+MSG-0708,"Wonderful, a refund in vouchers that expire next week. So generous.",sarcastic_negative,email,refund,True,train
+MSG-0709,"Brilliant, the return label costs more than the item. Great system.",sarcastic_negative,chat,refund,True,train
+MSG-0710,"Yes, please add a service fee for the honour of shopping here.",sarcastic_negative,review,pricing,True,train
+MSG-0711,"Yes, please keep my money a bit longer, I do not need it.",sarcastic_negative,social,refund,True,train
+MSG-0712,Thank you for delivering my frozen food warm. Exactly what I wanted.,sarcastic_negative,email,delivery,True,train
+MSG-0713,Great to see the delivery estimate change every time I refresh.,sarcastic_negative,chat,delivery,True,train
+MSG-0714,Nice to see my parcel thrown over the fence like a frisbee. Very sporty.,sarcastic_negative,review,delivery,True,train
+MSG-0715,"Fantastic, my new password and old password both fail. Impressive.",sarcastic_negative,social,account,True,train
+MSG-0716,Love how notifications turn back on by themselves. Very persistent.,sarcastic_negative,email,account,True,train
+MSG-0717,"Fantastic printer, it jams with such consistency.",sarcastic_negative,chat,product_quality,True,train
+MSG-0718,Lovely to drive to the depot myself. Who needs home delivery anyway.,sarcastic_negative,review,delivery,True,train
+MSG-0719,"So impressive, my return got lost between two buildings.",sarcastic_negative,social,refund,True,train
+MSG-0720,Thank you for sending my faulty heater back to me instead of a refund. Thoughtful.,sarcastic_negative,email,refund,True,train
+MSG-0721,"Fantastic shoes, the sole came off in the first rain.",sarcastic_negative,chat,product_quality,True,train
+MSG-0722,"Brilliant, my password reset link expired before it arrived.",sarcastic_negative,review,account,True,train
+MSG-0723,"Brilliant, the box arrived looking like it lost a fight. Great packing.",sarcastic_negative,social,delivery,True,train
+MSG-0724,"Super helpful, the login page just reloads forever.",sarcastic_negative,email,account,True,train
+MSG-0725,"Perfect, the student discount works on everything except what students buy.",sarcastic_negative,chat,pricing,True,train
+MSG-0726,So pleased the delivery window was 7am to 10pm. Very precise.,sarcastic_negative,review,delivery,True,train
+MSG-0727,"great job leaving my parcel with a neighbour i have never met, very social",sarcastic_negative,social,delivery,True,train
+MSG-0728,"Great drill, the battery lasts almost five minutes.",sarcastic_negative,email,product_quality,True,train
+MSG-0729,"Oh perfect, signature required and nobody knocked.",sarcastic_negative,chat,delivery,True,train
+MSG-0730,"Really love the new login process, only seven steps now.",sarcastic_negative,review,account,True,train
+MSG-0731,"So happy with the jeans, they faded to a new colour after one wash.",sarcastic_negative,social,product_quality,True,train
+MSG-0732,"Fantastic Black Friday deal, same price with a red sticker.",sarcastic_negative,email,pricing,True,train
+MSG-0733,"Amazing kids toy, survived a full hour.",sarcastic_negative,chat,product_quality,True,train
+MSG-0734,"Oh perfect, frost proof pot cracked in the first frost.",sarcastic_negative,review,product_quality,True,train
+MSG-0735,Really appreciate being charged for items that are out of stock.,sarcastic_negative,social,pricing,True,train
+MSG-0736,"Thanks for charging me twice, I always wanted to pay double.",sarcastic_negative,email,pricing,True,train
+MSG-0737,Love how fast you take my money and how slow you give it back.,sarcastic_negative,chat,refund,True,train
+MSG-0738,"Amazing, two accounts with my email and neither works.",sarcastic_negative,review,account,True,train
+MSG-0739,"Perfect, my express order is now slower than a snail with a map.",sarcastic_negative,social,delivery,True,train
+MSG-0740,Nice smell of burning plastic every time I use the hair dryer. Cosy.,sarcastic_negative,email,product_quality,True,train
+MSG-0741,"Oh how kind, they kept the shipping cost on a faulty item.",sarcastic_negative,chat,refund,True,train
+MSG-0742,Thanks for deleting my saved addresses. I love typing them again.,sarcastic_negative,review,account,True,train
+MSG-0743,"great, they say the return never arrived even with tracking. love it",sarcastic_negative,social,refund,True,train
+MSG-0744,"Perfect, the verification email goes straight to nowhere.",sarcastic_negative,email,account,True,train
+MSG-0745,"Fantastic, 10 working days became 30. Maths is hard.",sarcastic_negative,chat,refund,True,train
+MSG-0746,"Amazing discount, it saved me a whole one cent.",sarcastic_negative,review,pricing,True,train
+MSG-0747,"Wonderful, the app froze when I opened my profile. Classic.",sarcastic_negative,social,account,True,train
+MSG-0748,"Ah yes, the two day shipping that took two weeks. Classic.",sarcastic_negative,email,delivery,True,train
+MSG-0749,Thanks so much for delivering my order to the wrong town. Very creative.,sarcastic_negative,chat,delivery,True,train
+MSG-0750,"Brilliant, the price doubled overnight. Such a great deal.",sarcastic_negative,review,pricing,True,train
+MSG-0751,Amazing how the tracking updates only after the parcel is lost.,sarcastic_negative,social,delivery,True,train
+MSG-0752,Six weeks for a refund. You are really setting speed records.,sarcastic_negative,email,refund,True,train
+MSG-0753,Love my new non stick pan. Everything sticks. Very innovative.,sarcastic_negative,chat,product_quality,True,train
+MSG-0754,Love how next day delivery means next month.,sarcastic_negative,review,delivery,True,train
+MSG-0755,So kind of you to raise the price right after I subscribed.,sarcastic_negative,social,pricing,True,train
+MSG-0756,So helpful that the courier hotline plays music for an hour.,sarcastic_negative,email,delivery,True,train
+MSG-0757,"Oh sure, charge me for a paper bag on an online order. Makes sense.",sarcastic_negative,chat,pricing,True,train
+MSG-0758,"Wow, a small order fee bigger than the small order.",sarcastic_negative,review,pricing,True,train
+MSG-0759,"What lovely blackout curtains, I can read in the dark now.",sarcastic_negative,social,product_quality,True,train
+MSG-0760,"Perfect toaster, burnt on one side and frozen on the other.",sarcastic_negative,email,product_quality,True,train
+MSG-0761,Really appreciate the delivery photo of someone else's door.,sarcastic_negative,chat,delivery,True,train
+MSG-0762,Still waiting on that refund. Maybe my grandchildren will get it.,sarcastic_negative,review,refund,True,train
+MSG-0763,Great job losing my return. Truly impressive.,sarcastic_negative,social,refund,True,train
+MSG-0764,"Lovely, the app resets to the wrong language every morning.",sarcastic_negative,email,account,True,train
+MSG-0765,"Amazing loyalty points, they expire before you can use them.",sarcastic_negative,chat,pricing,True,train
+MSG-0766,"Oh wonderful, the waterproof jacket soaked me through.",sarcastic_negative,review,product_quality,True,train
+MSG-0767,Great to see my membership renew without asking. So thoughtful.,sarcastic_negative,social,pricing,True,train
+MSG-0768,"Really impressed, the suitcase wheel lasted a whole trip.",sarcastic_negative,email,product_quality,True,train
+MSG-0769,"Love the refund status page, it has said pending since summer.",sarcastic_negative,chat,refund,True,train
+MSG-0770,love how the free shipping threshold moves every time i get close,sarcastic_negative,review,pricing,True,train
+MSG-0771,"Yay, half my order arrived. The other half must be enjoying the trip.",sarcastic_negative,social,delivery,True,train
+MSG-0772,"Lovely surprise, the currency conversion fee nobody mentioned.",sarcastic_negative,email,pricing,True,train
+MSG-0773,Thank you for the hidden interest on my zero interest plan.,sarcastic_negative,chat,pricing,True,train
+MSG-0774,"Excellent earrings, my ears are now a lovely shade of green.",sarcastic_negative,review,product_quality,True,train
+MSG-0775,"Oh sure, I love filling in the same refund form five times.",sarcastic_negative,social,refund,True,train
+MSG-0776,"Excellent, my loyalty points disappeared after the update. Thanks.",sarcastic_negative,email,account,True,train
+MSG-0777,Nice to be told the refund is with my bank. My bank says it is not.,sarcastic_negative,chat,refund,True,train
+MSG-0778,"What a lovely policy, no refunds on faulty items. Customer first.",sarcastic_negative,review,refund,True,train
+MSG-0779,Top marks for a kettle that leaks all over the counter.,sarcastic_negative,social,product_quality,True,train
+MSG-0780,"Such a smooth update, I only had to log in nine times today.",sarcastic_negative,email,account,True,train
+MSG-0781,"Superb, they claim my unworn shoes were used. Great eyesight.",sarcastic_negative,chat,refund,True,train
+MSG-0782,"Thanks, the account merge wiped my whole wishlist. Very tidy.",sarcastic_negative,review,account,True,train
+MSG-0783,"Superb quality, the shirt shrank two sizes after one wash.",sarcastic_negative,social,product_quality,True,train
+MSG-0784,"Love the mattress, it now has a lovely hole in the middle.",sarcastic_negative,email,product_quality,True,train
+MSG-0785,Love waiting a month for a refund on an order that never came.,sarcastic_negative,chat,refund,True,train
+MSG-0786,"Wow, see through curtains. Just what I needed for my bedroom.",sarcastic_negative,review,product_quality,True,train
+MSG-0787,Thanks for refunding half. I guess the other half is a tip.,sarcastic_negative,social,refund,True,train
+MSG-0788,"Oh nice, express shipping price for standard delivery speed.",sarcastic_negative,email,pricing,True,train
+MSG-0789,Love that the password reset email takes three days. So secure.,sarcastic_negative,chat,account,True,train
+MSG-0790,So nice of you to charge me for a subscription I cancelled.,sarcastic_negative,review,pricing,True,train
+MSG-0791,"Fantastic, my refund disappeared into a black hole.",sarcastic_negative,social,refund,True,train
+MSG-0792,"Cheers for the free car wash, my parcel came soaked through.",sarcastic_negative,email,delivery,True,train
+MSG-0793,"Great, another delivered parcel that is not at my door. Love the mystery.",sarcastic_negative,chat,delivery,True,train
+MSG-0794,"Oh wonderful, the app shows me someone else's orders. Great privacy.",sarcastic_negative,review,account,True,train
+MSG-0795,"Great fan, it sounds like a helicopter taking off.",sarcastic_negative,social,product_quality,True,train
+MSG-0796,"Brilliant knife, it cannot cut butter.",sarcastic_negative,email,product_quality,True,train
+MSG-0797,"Wow, support needed four days to notice my account was hacked. Fast.",sarcastic_negative,chat,account,True,train
+MSG-0798,"Great, the promo code removed my free shipping. Clever.",sarcastic_negative,review,pricing,True,train
+MSG-0799,"What a masterpiece, the lamp flickers like a horror movie.",sarcastic_negative,social,product_quality,True,train
+MSG-0800,So nice to accept the cookie banner on every single login.,sarcastic_negative,email,account,True,train
+MSG-0801,"Fast delivery to a remote village, very impressed.",positive,chat,delivery,False,golden
+MSG-0802,The replacement arrived and I could keep the faulty one. Very generous.,positive,review,refund,False,golden
+MSG-0803,Really impressed how quickly this got to me during the holiday rush.,positive,social,delivery,False,golden
+MSG-0804,"Happy with the price, happy with the product.",positive,email,pricing,False,golden
+MSG-0805,Thanks for the quick refund on the wrong size shoes.,positive,chat,refund,False,golden
+MSG-0806,The fabric is soft and has not faded after many washes.,positive,review,product_quality,False,golden
+MSG-0807,Wool jumper is warm and does not itch at all.,positive,social,product_quality,False,golden
+MSG-0808,Quick and fair refund after I reported the faulty kettle.,positive,email,refund,False,golden
+MSG-0809,Very easy to switch the account language.,positive,chat,account,False,golden
+MSG-0810,I like that I can choose a safe place for the parcel. Worked perfectly.,positive,review,delivery,False,golden
+MSG-0811,Very smooth exchange for a bigger size.,positive,social,refund,False,golden
+MSG-0812,The account app update fixed all my issues. Thank you.,positive,email,account,False,golden
+MSG-0813,Shipping updates by text were clear and timely.,positive,chat,delivery,False,golden
+MSG-0814,"Great value family pack, lasts us the whole month.",positive,review,pricing,False,golden
+MSG-0815,Returned a gift with no receipt and still got credit. Thank you.,positive,social,refund,False,golden
+MSG-0816,Really good customer service with my return.,positive,email,refund,False,golden
+MSG-0817,"Box was small and recyclable, no wasted plastic. Love it.",positive,chat,delivery,False,golden
+MSG-0818,Refund for the broken vase came within 48 hours.,positive,review,refund,False,golden
+MSG-0819,Changing my phone number in the account worked first time.,positive,social,account,False,golden
+MSG-0820,"The lamp gives a warm, cosy light. Exactly what I wanted.",positive,email,product_quality,False,golden
+MSG-0821,Saving multiple addresses makes gifting so easy.,positive,chat,account,False,golden
+MSG-0822,"Faulty heater, sent it back, they returned it to me instead of a refund.",negative,review,refund,False,golden
+MSG-0823,Battery life is nowhere near what was advertised.,negative,social,product_quality,False,golden
+MSG-0824,The refund was smaller than what I paid.,negative,email,refund,False,golden
+MSG-0825,"I cannot change my email address, the button does nothing.",negative,chat,account,False,golden
+MSG-0826,I never got the welcome email so I cannot activate my account.,negative,review,account,False,golden
+MSG-0827,"Cannot update my phone number, it says invalid format.",negative,social,account,False,golden
+MSG-0828,My account shows someone else's orders.,negative,email,account,False,golden
+MSG-0829,Signature was required but they left it at the door anyway.,negative,chat,delivery,False,golden
+MSG-0830,Charged a premium price for an item that is basic.,negative,review,pricing,False,golden
+MSG-0831,The screen scratched on the very first day.,negative,social,product_quality,False,golden
+MSG-0832,Refund refused even though the item was faulty.,negative,email,refund,False,golden
+MSG-0833,"This used to be affordable, now it is twice the price.",negative,chat,pricing,False,golden
+MSG-0834,Free shipping threshold went up again.,negative,review,pricing,False,golden
+MSG-0835,Price on the website and the app were different and I paid the higher one.,negative,social,pricing,False,golden
+MSG-0836,The watch strap snapped within a week.,negative,email,product_quality,False,golden
+MSG-0837,Printer jams on every second page.,negative,chat,product_quality,False,golden
+MSG-0838,I was charged for a membership on an account I closed.,negative,review,account,False,golden
+MSG-0839,Refund was blocked because I lost the original box.,negative,social,refund,False,golden
+MSG-0840,Customer service hung up on me when I asked about my refund.,negative,email,refund,False,golden
+MSG-0841,Updated delivery date has passed again and still nothing.,negative,chat,delivery,False,golden
+MSG-0842,Price matching was refused because of a tiny technical reason.,negative,review,pricing,False,golden
+MSG-0843,The water bottle leaks in my bag every day.,negative,social,product_quality,False,golden
+MSG-0844,Where can I see the estimated delivery date?,neutral,email,delivery,False,golden
+MSG-0845,Which currencies can I pay in?,neutral,chat,pricing,False,golden
+MSG-0846,How do I start a return?,neutral,review,refund,False,golden
+MSG-0847,Can I use two discount codes on one order?,neutral,social,pricing,False,golden
+MSG-0848,Can the jeans be tumble dried?,neutral,email,product_quality,False,golden
+MSG-0849,Where are the privacy settings?,neutral,chat,account,False,golden
+MSG-0850,What are the dimensions of the desk?,neutral,review,product_quality,False,golden
+MSG-0851,How do I report a delivery problem?,neutral,social,delivery,False,golden
+MSG-0852,Does the blender come with a warranty?,neutral,email,product_quality,False,golden
+MSG-0853,Can I return items from abroad?,neutral,chat,refund,False,golden
+MSG-0854,What is the minimum order for free shipping?,neutral,review,pricing,False,golden
+MSG-0855,Is there a fee for cash on delivery?,neutral,social,pricing,False,golden
+MSG-0856,"Order placed this morning, when will it ship?",neutral,email,delivery,False,golden
+MSG-0857,Are prices the same in every country?,neutral,chat,pricing,False,golden
+MSG-0858,Does the bike light have a rechargeable battery?,neutral,review,product_quality,False,golden
+MSG-0859,What is the tracking number for order 5523?,neutral,social,delivery,False,golden
+MSG-0860,How long do refunds usually take?,neutral,email,refund,False,golden
+MSG-0861,Is the paint on this toy non toxic?,neutral,chat,product_quality,False,golden
+MSG-0862,Do you have a price alert feature?,neutral,review,pricing,False,golden
+MSG-0863,Do you refund the full price if the item is used once?,neutral,social,refund,False,golden
+MSG-0864,is there a business account option,neutral,email,account,False,golden
+MSG-0865,Do you refund to the original payment method?,neutral,chat,refund,False,golden
+MSG-0866,"Oh good, my parcel is out for delivery for the fourth day in a row.",sarcastic_negative,review,delivery,True,golden
+MSG-0867,Really great that the drop off point refuses returns. Very useful.,sarcastic_negative,social,refund,True,golden
+MSG-0868,"Wonderful water bottle, it waters my bag every day.",sarcastic_negative,email,product_quality,True,golden
+MSG-0869,"Great returns process, only needed four photos and two calls.",sarcastic_negative,chat,refund,True,golden
+MSG-0870,"Oh good, a delivery fee bigger than my order. Great value.",sarcastic_negative,review,pricing,True,golden
+MSG-0871,"Such a sturdy chair, it wobbles like jelly.",sarcastic_negative,social,product_quality,True,golden
+MSG-0872,"Thanks for the premium packaging, a single plastic bag.",sarcastic_negative,email,product_quality,True,golden
+MSG-0873,"Great update, now the app forgets me every five minutes.",sarcastic_negative,chat,account,True,golden
+MSG-0874,Love paying extra to pay by card. Very modern.,sarcastic_negative,review,pricing,True,golden
+MSG-0875,"Great blender, it blends for a week and then retires.",sarcastic_negative,social,product_quality,True,golden
+MSG-0876,"great quality socks, holes included at no extra cost",sarcastic_negative,email,product_quality,True,golden
+MSG-0877,"Oh good, a handling fee on my refund. For handling nothing.",sarcastic_negative,chat,refund,True,golden
+MSG-0878,"Excellent, my parcel visited three countries before reaching me.",sarcastic_negative,review,delivery,True,golden
+MSG-0879,"Perfect, my refund was processed in a currency I do not use.",sarcastic_negative,social,refund,True,golden
+MSG-0880,"Oh nice, my order history vanished. Very helpful.",sarcastic_negative,email,account,True,golden
+MSG-0881,"Fantastic, the return window closed while I waited for the label.",sarcastic_negative,chat,refund,True,golden
+MSG-0882,"Excellent service, they closed my refund ticket without reading it.",sarcastic_negative,review,refund,True,golden
+MSG-0883,"Brilliant pricing, refurbished costs the same as new.",sarcastic_negative,social,pricing,True,golden
+MSG-0884,Thanks for the used looking item with free fingerprints.,sarcastic_negative,email,product_quality,True,golden
+MSG-0885,"Fantastic, the glasses arrived as a nice puzzle of broken pieces.",sarcastic_negative,chat,delivery,True,golden
+MSG-0886,"Fantastic tracking, it has said in transit for ten days. Very informative.",sarcastic_negative,review,delivery,True,golden
+MSG-0887,"Fantastic headphones, now with free crackling in the left ear.",sarcastic_negative,social,product_quality,True,golden
+MSG-0888,"Great feature, the session expires while I am typing.",sarcastic_negative,email,account,True,golden
+MSG-0889,"Thanks for the security alert, one week after the login.",sarcastic_negative,chat,account,True,golden
+MSG-0890,Thanks for the refund email. Shame there was no actual refund.,sarcastic_negative,review,refund,True,golden
+MSG-0891,"Amazing, the chat bot loops forever when I say refund.",sarcastic_negative,social,refund,True,golden
+MSG-0892,"Perfect, my refund went to a card I closed last year. Very smart.",sarcastic_negative,email,refund,True,golden
+MSG-0893,Really helpful that support cannot find my account with my order number.,sarcastic_negative,chat,account,True,golden
+MSG-0894,"Brilliant, face login now works for everyone except me.",sarcastic_negative,review,account,True,golden
+MSG-0895,"Wonderful, another login code that never shows up. Great security.",sarcastic_negative,social,account,True,golden
+MSG-0896,"Oh great, my gift card balance is now zero. Magic.",sarcastic_negative,email,account,True,golden
+MSG-0897,"Such quality, the watch strap lasted a week.",sarcastic_negative,chat,product_quality,True,golden
+MSG-0898,"Superb service, the courier rang once and ran. Olympic level.",sarcastic_negative,review,delivery,True,golden
+MSG-0899,"Wow, they refunded the wrong amount twice. Consistent at least.",sarcastic_negative,social,refund,True,golden
+MSG-0900,"Great, the price changed while I was paying. Very exciting.",sarcastic_negative,email,pricing,True,golden
+MSG-0901,Notification settings are easy to manage now.,positive,chat,account,False,test
+MSG-0902,I appreciate the clear breakdown of tax and shipping on the receipt.,positive,review,pricing,False,test
+MSG-0903,Returns from abroad were easy too. Impressed.,positive,social,refund,False,test
+MSG-0904,The new account settings page is clear and simple.,positive,email,account,False,test
+MSG-0905,My new mattress has fixed my back pain. Fantastic quality.,positive,chat,product_quality,False,test
+MSG-0906,"Prices in the app and website match, which makes it easy.",positive,review,pricing,False,test
+MSG-0907,I like the reminders for saved items in my basket.,positive,social,account,False,test
+MSG-0908,The pan heats evenly and nothing sticks.,positive,email,product_quality,False,test
+MSG-0909,They refunded the price difference when the item went on sale. Fantastic.,positive,chat,refund,False,test
+MSG-0910,Support recovered my account after I lost my phone. Lifesaver.,positive,review,account,False,test
+MSG-0911,"The sale prices are real discounts, not fake ones. Appreciated.",positive,social,pricing,False,test
+MSG-0912,"You charged exactly what was shown, no surprises. Thank you.",positive,email,pricing,False,test
+MSG-0913,The drill is powerful and the battery lasts all day.,positive,chat,product_quality,False,test
+MSG-0914,Arrived well before the estimated date. Very happy.,positive,review,delivery,False,test
+MSG-0915,Updating my billing address was quick.,positive,social,account,False,test
+MSG-0916,Returns were simple and the refund came quickly.,positive,email,refund,False,test
+MSG-0917,Rescheduling the delivery online was easy and the new slot worked fine.,positive,chat,delivery,False,test
+MSG-0918,It is great that I can see delivery history in my account.,positive,review,account,False,test
+MSG-0919,"Really easy to return, no questions asked.",positive,social,refund,False,test
+MSG-0920,"Clear instructions for the return, took no time at all.",positive,email,refund,False,test
+MSG-0921,"The parcel locker option is brilliant, picked it up on my way home.",positive,chat,delivery,False,test
+MSG-0922,The toaster browns evenly on both sides. Simple but perfect.,positive,review,product_quality,False,test
+MSG-0923,Came exactly on the day the website said. Reliable as always.,positive,social,delivery,False,test
+MSG-0924,"The driver rang twice and waited, really appreciate the patience.",positive,email,delivery,False,test
+MSG-0925,"Very happy with the quality of the kids raincoat, kept them dry all day.",positive,chat,product_quality,False,test
+MSG-0926,Price shown in search results was lower than on the product page.,negative,review,pricing,False,test
+MSG-0927,Socks got holes after a few wears.,negative,social,product_quality,False,test
+MSG-0928,Pre order price was higher than the release price. Felt cheated.,negative,email,pricing,False,test
+MSG-0929,"Ordered weeks ago, still says preparing for dispatch.",negative,chat,delivery,False,test
+MSG-0930,Refund request got rejected by an automatic system with no reason.,negative,review,refund,False,test
+MSG-0931,"Package was left on the street outside, anyone could have taken it.",negative,social,delivery,False,test
+MSG-0932,Colour looks nothing like the photos.,negative,email,product_quality,False,test
+MSG-0933,Login with my phone number stopped working after the update.,negative,chat,account,False,test
+MSG-0934,Support asked for so many documents just to unlock my account.,negative,review,account,False,test
+MSG-0935,Express delivery was slower than standard last time. Waste of money.,negative,social,delivery,False,test
+MSG-0936,The bike lock broke in the cold.,negative,email,product_quality,False,test
+MSG-0937,The parcel was thrown on the doorstep and the plant inside snapped.,negative,chat,delivery,False,test
+MSG-0938,"Faulty item outside 30 days, so they will not refund even with a warranty.",negative,review,refund,False,test
+MSG-0939,Order tracking does not show up in my account.,negative,social,account,False,test
+MSG-0940,The refund reference number they gave me does not exist.,negative,email,refund,False,test
+MSG-0941,I was logged into someone else's account by mistake. Scary.,negative,chat,account,False,test
+MSG-0942,Speaker sound is tinny and distorted at mid volume.,negative,review,product_quality,False,test
+MSG-0943,They delivered to the wrong house and the neighbours deny having it.,negative,social,delivery,False,test
+MSG-0944,"I was told to wait 10 working days, then another 10.",negative,email,refund,False,test
+MSG-0945,The return courier never came to collect it.,negative,chat,refund,False,test
+MSG-0946,The frozen food delivery arrived warm. Had to throw it all away.,negative,review,delivery,False,test
+MSG-0947,Billing address keeps resetting to the old one.,negative,social,account,False,test
+MSG-0948,Someone logged into my account from another country.,negative,email,account,False,test
+MSG-0949,The vacuum loses suction after five minutes.,negative,chat,product_quality,False,test
+MSG-0950,You took payment for items that were out of stock.,negative,review,pricing,False,test
+MSG-0951,The price went up the day after I put it in my basket.,negative,social,pricing,False,test
+MSG-0952,The gloves are so thin my hands freeze.,negative,email,product_quality,False,test
+MSG-0953,Parcel delivered with someone else's name and items.,negative,chat,delivery,False,test
+MSG-0954,The return address on the label was wrong and the parcel came back.,negative,review,refund,False,test
+MSG-0955,Order split into four parcels and one never arrived.,negative,social,delivery,False,test
+MSG-0956,Do you ship fragile items in special packaging?,neutral,email,delivery,False,test
+MSG-0957,Can I get cash back instead of credit?,neutral,chat,refund,False,test
+MSG-0958,Can I add an item to an order that has already shipped?,neutral,review,delivery,False,test
+MSG-0959,Can I collect from the depot myself?,neutral,social,delivery,False,test
+MSG-0960,How do I know which courier has my parcel?,neutral,email,delivery,False,test
+MSG-0961,How do I log out of all devices?,neutral,chat,account,False,test
+MSG-0962,Can I have two accounts with one email?,neutral,review,account,False,test
+MSG-0963,What is the password length requirement?,neutral,social,account,False,test
+MSG-0964,How is the shipping cost calculated?,neutral,email,pricing,False,test
+MSG-0965,Are prices different for business customers?,neutral,chat,pricing,False,test
+MSG-0966,Can a courier collect my return?,neutral,review,refund,False,test
+MSG-0967,Is the warranty included in the price?,neutral,social,pricing,False,test
+MSG-0968,Do you charge extra for gift wrapping?,neutral,email,pricing,False,test
+MSG-0969,Is the price in the app the same as on the website?,neutral,chat,pricing,False,test
+MSG-0970,Can I pay part with a gift card and part with my card?,neutral,review,pricing,False,test
+MSG-0971,Do you offer a first order discount?,neutral,social,pricing,False,test
+MSG-0972,What if my original card is closed?,neutral,email,refund,False,test
+MSG-0973,Is the printer compatible with my laptop?,neutral,chat,product_quality,False,test
+MSG-0974,Does my order come in one box or several?,neutral,review,delivery,False,test
+MSG-0975,Does the watch work with Android phones?,neutral,social,product_quality,False,test
+MSG-0976,Can I delay my delivery until next week?,neutral,email,delivery,False,test
+MSG-0977,what courier do you use for big items,neutral,chat,delivery,False,test
+MSG-0978,Can the toaster fit bagels?,neutral,review,product_quality,False,test
+MSG-0979,Is the baby monitor encrypted?,neutral,social,product_quality,False,test
+MSG-0980,Does the kettle have a limescale filter?,neutral,email,product_quality,False,test
+MSG-0981,How far in advance can I book a delivery slot?,neutral,chat,delivery,False,test
+MSG-0982,How do I change notification settings?,neutral,review,account,False,test
+MSG-0983,Can I check out as a guest?,neutral,social,account,False,test
+MSG-0984,Is the price on the product page final?,neutral,email,pricing,False,test
+MSG-0985,Do accounts expire if I do not use them?,neutral,chat,account,False,test
+MSG-0986,"Wow, a surprise fee at checkout. My favourite kind of surprise.",sarcastic_negative,review,pricing,True,test
+MSG-0987,"Oh good, my new rug sheds more than my dog.",sarcastic_negative,social,product_quality,True,test
+MSG-0988,"Superb, every month a new price increase. Keeps life interesting.",sarcastic_negative,email,pricing,True,test
+MSG-0989,"Brilliant, the restocking fee costs more than the item.",sarcastic_negative,chat,pricing,True,test
+MSG-0990,"Amazing, the settings page saves nothing. Very relaxing.",sarcastic_negative,review,account,True,test
+MSG-0991,love that i unsubscribed and now get twice as many emails,sarcastic_negative,social,account,True,test
+MSG-0992,"Excellent, the refund was rejected by a bot. Very personal service.",sarcastic_negative,email,refund,True,test
+MSG-0993,"Brilliant password rules, no password I can think of is allowed.",sarcastic_negative,chat,account,True,test
+MSG-0994,Thanks for the Christmas present that arrived in February. Very festive.,sarcastic_negative,review,delivery,True,test
+MSG-0995,So helpful that every agent tells me something different about my refund.,sarcastic_negative,social,refund,True,test
+MSG-0996,"Lovely, the handle fell off on day one. Top quality.",sarcastic_negative,email,product_quality,True,test
+MSG-0997,"Such a bargain, the bundle costs more than buying things separately.",sarcastic_negative,chat,pricing,True,test
+MSG-0998,"What a deal, tax charged twice. Double the fun.",sarcastic_negative,review,pricing,True,test
+MSG-0999,"Fantastic, logged out in the middle of checkout. Again.",sarcastic_negative,social,account,True,test
+MSG-1000,"Wonderful, the courier left my package in the rain again. So thoughtful.",sarcastic_negative,email,delivery,True,test
